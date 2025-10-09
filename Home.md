@@ -88,7 +88,7 @@ Los requisitos funcionales describen las funcionalidades que debe ofrecer el sis
 
 ### ÉPICOS
 
-#### RF1: Registro y autenticación de usuarios (artistas y oyentes)
+### RF1: Registro y autenticación de usuarios (artistas y oyentes)
 - **Registro de oyente**
   - *Historia de usuario:* Como oyente, quiero crear una cuenta con mi email para poder acceder a la plataforma.
   - *Subtareas / Criterios:*
@@ -109,7 +109,7 @@ Los requisitos funcionales describen las funcionalidades que debe ofrecer el sis
 
 ---
 
-#### RF2: Gestión de perfiles de artista
+### RF2: Gestión de perfiles de artista
 - **Edición de perfil de artista**
   - *Historia de usuario:* Como artista, quiero editar mi perfil para mantener mi información actualizada.
   - *Subtareas / Criterios:*
@@ -131,7 +131,7 @@ Los requisitos funcionales describen las funcionalidades que debe ofrecer el sis
 
 ---
 
-#### RF3: Subida de contenido musical (álbumes, canciones sueltas, demos)
+### RF3: Subida de contenido musical (álbumes, canciones sueltas, demos)
 - **Subida de canciones sueltas**
   - *Historia de usuario:* Como artista, quiero subir canciones individuales para que los oyentes puedan escucharlas en la plataforma.
   - *Subtareas / Criterios:*
@@ -151,7 +151,7 @@ Los requisitos funcionales describen las funcionalidades que debe ofrecer el sis
 
 ---
 
-#### RF4: Gestión de precios
+### RF4: Gestión de precios
 - **Establecer precio de canciones y álbumes**
   - *Historia de usuario:* Como artista, quiero definir el precio de mis canciones y álbumes para poder vender mi música en la plataforma.
   - *Subtareas / Criterios:*
