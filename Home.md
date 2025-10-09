@@ -462,7 +462,7 @@ En la primera tabla se incluyen los *requisitos funcionales (RF)*, organizados e
 | RNF-8 | El sistema debe estar disponible inicialmente en español, con soporte para traducciones futuras. | Relacionado con RNF2 (multiplataforma) |
 | RNF-9 | El código debe seguir principios de diseño limpio y modular. | Relacionado con RNF6 (integración), RNF7 (trazabilidad) |
 
-## Tener en cuenta la granularidad de los requisitos
+# Tener en cuenta la granularidad de los requisitos
 
 La granularidad de los requisitos se refiere al nivel de detalle y descomposición con el que se especifican las funcionalidades y características del sistema. En nuestro proyecto, hemos aplicado distintos niveles de granularidad según la naturaleza de cada requisito:
 
