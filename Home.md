@@ -109,7 +109,7 @@ Los requisitos funcionales describen las funcionalidades que debe ofrecer el sis
 
 ---
 
-#### RF2: Creación y gestión de perfiles de artista
+#### RF2: Gestión de perfiles de artista
 - **Edición de perfil de artista**
   - *Historia de usuario:* Como artista, quiero editar mi perfil para mantener mi información actualizada.
   - *Subtareas / Criterios:*
@@ -427,4 +427,51 @@ Los requisitos no funcionales se debe identificar los atributos de calidad desea
   - Configurar herramientas de análisis de calidad de código (linters, SonarQube, etc.).
   - Establecer un flujo de revisión de código antes de cada merge.
   - Documentar la arquitectura y convenciones de desarrollo para el equipo.
+
+# Relaciones entre requisitos
+
+Los siguientes cuadros presentan la clasificación de los requisitos del sistema.  
+En la primera tabla se incluyen los *requisitos funcionales (RF)*, organizados en épicos y funcionalidades, junto con sus dependencias, lo que permite identificar la secuencia lógica de desarrollo.
+
+## Requisitos Funcionales
+
+| Épico / Requisito | Feature | Dependencias adicionales detectadas |
+|------------------|---------|-----------------------------------|
+| RF-1. Registro y autenticación de usuarios | RF-1.1 Registro de oyente <br> RF-1.2 Registro de artista <br> RF-1.3 Inicio de sesión | Base para todos los demás (RF-2 a RF-10, RNF1–RNF9). Sin autenticación no se puede gestionar perfiles, comprar, vender ni hacer streaming. |
+| RF-2. Creación y gestión de perfiles de artista | RF-2.1 Edición de perfil <br> RF-2.2 Visualización de perfil <br> RF-2.3 Eliminación de perfil | Depende de RF-1 (autenticación). Necesario para RF-3 (subida de música) y RF-7 (compartir en redes). |
+| RF-3. Subida de contenido musical | RF-3.1 Canciones sueltas <br> RF-3.2 Álbumes | Depende de RF-2 (perfil de artista). Necesario para RF-4 (precios), RF-5 (ventas) y RF-6 (streaming). |
+| RF-4. Gestión de precios | RF-4.1 Establecer precio <br> RF-4.2 Modificar precio <br> RF-4.3 Visualización de precios | Depende de RF-3 (subida de contenido) y de RF-1(Necesita que haya un artista). Necesario para RF-5 (compra de música). |
+| RF-5. Venta directa de música | RF-5.1 Compra de canciones <br> RF-5.2 Compra de álbumes <br> RF-5.3 Comprobante de compra <br> RF-5.4 Gestión de errores | Depende de RF-1 (autenticación), RF-3 (contenido), RF-4 (precios). Requiere RNF5 (transacciones seguras). |
+| RF-6. Streaming de música | RF-6.1 Reproducción <br> RF-6.2 Listas de reproducción <br> RF-6.3 Aleatorio/repetición <br> RF-6.4 Calidad de streaming | Depende de RF-3 (subida de contenido) y RF-1 (autenticación). Requiere RNF-1. |
+| RF-7. Integración con redes sociales | RF-7.1 Compartir contenido | Depende de RF-2 (perfil) y RF-3 (contenido musical). |
+| RF-8. Retroalimentación del usuario | RF-8.1 Comentarios <br> RF-8.2 Valoraciones | Depende de RF-3 (contenido disponible). Requiere RF-1 (autenticación de oyente). |
+| RF-9. Panel de control del artista | RF-9.1 Estadísticas de reproducción <br> RF-9.2 Ingresos <br> RF-9.3 Gestión de contenido | Depende de RF-3 (contenido) y RF-5 (ventas). Necesita RNF7 (trazabilidad de datos). Requiere RF-1 (autenticación de oyente). |
+| RF-10. Soporte y contacto | RF-10.1 Tickets de soporte <br> RF-10.2 Base de conocimiento | Depende de RF-1 (autenticación de usuarios). |
+
+## Requisitos No Funcionales
+
+| REQUISITO | DESCRIPCIÓN | RELACIÓN ENTRE REQUISITOS NO FUNCIONALES |
+|-----------|------------|----------------------------------------|
+| RNF-1 | El sistema debe estar disponible un 90% del tiempo (alta disponibilidad). | Se relaciona con RNF2 (multiplataforma), RNF3 (rendimiento) |
+| RNF-2 | La interfaz debe ser accesible desde dispositivos móviles y de escritorio. | Relacionado con RNF1 (disponibilidad), RNF8 (idiomas) |
+| RNF-3 | Los tiempos de respuesta no deben superar los 2 segundos para el 95% de solicitudes. | Depende de RNF1 (disponibilidad) y RNF2 (multiplataforma) |
+| RNF-4 | El sistema debe cumplir con el RGPD y respetar la privacidad del usuario. | Relacionado con RNF5 (seguridad en transacciones) |
+| RNF-5 | Implementación de una pasarela de pago segura | Relacionado con RNF4 (privacidad), RNF6 (integración segura) |
+| RNF-6 | El sistema debe permitir integración continua y despliegue automatizado. | Relacionado con RNF7 (trazabilidad), RNF9 (código limpio) |
+| RNF-7 | Debe garantizarse la trazabilidad de los cambios y versiones de software. | Relacionado con RNF6 (CI/CD), RNF9 (diseño modular) |
+| RNF-8 | El sistema debe estar disponible inicialmente en español, con soporte para traducciones futuras. | Relacionado con RNF2 (multiplataforma) |
+| RNF-9 | El código debe seguir principios de diseño limpio y modular. | Relacionado con RNF6 (integración), RNF7 (trazabilidad) |
+
+## Tener en cuenta la granularidad de los requisitos
+
+La granularidad de los requisitos se refiere al nivel de detalle y descomposición con el que se especifican las funcionalidades y características del sistema. En nuestro proyecto, hemos aplicado distintos niveles de granularidad según la naturaleza de cada requisito:
+
+Para los requisitos funcionales, hemos establecido una estructura jerárquica que comienza con épicos de alto nivel (como "RF-1: Registro y autenticación de usuarios") y se descompone en features específicas (como "RF-1.1: Registro de oyente"), llegando finalmente al nivel de historias de usuario con sus correspondientes criterios de aceptación y subtareas. 
+
+Para los requisitos no funcionales, hemos optado por una especificación cuantificable y medible, estableciendo umbrales y criterios de validación explícitos. Por ejemplo:
+
+- RNF3: "95% de las solicitudes deben recibir respuesta en ≤ 2 segundos"
+- RNF1: "Disponibilidad ≥ 90% (máx. 36,5 días de inactividad/año)"
+
+Esta granularidad adecuada nos permitirá realizar una validación efectiva mediante pruebas de rendimiento, seguridad y usabilidad, asegurando que el sistema cumple con los atributos de calidad esperados.
 
