@@ -171,7 +171,7 @@ Los requisitos funcionales describen las funcionalidades que debe ofrecer el sis
 
 ---
 
-#### RF5: Venta directa de música
+### RF5: Venta directa de música
 - **Compra de canciones sueltas**
   - *Historia de usuario:* Como oyente, quiero comprar canciones individuales para poder escucharlas de manera permanente.
   - *Subtareas / Criterios:*
@@ -190,5 +190,241 @@ Los requisitos funcionales describen las funcionalidades que debe ofrecer el sis
 - **Recepción de comprobante de compra**
   - *Historia de usuario:* Como oyente, quiero recibir un comprobante de compra para tener constancia de mi transacción.
   - *Subtareas / Criterios:*
-    - Enviar recibo o factura por correo electrónico.
     - Mostrar confirmación de compra en la interfaz.
+
+---
+
+### RF6: Streaming de música
+- **Reproducción de canciones**
+  - *Historia de usuario:* Como oyente, quiero reproducir canciones en línea para poder escucharlas sin descargarlas.
+  - *Subtareas / Criterios:*
+    - Seleccionar canción desde catálogo o perfil de artista.
+    - Iniciar reproducción en streaming sin interrupciones.
+    - Mostrar controles de reproducción (play, pausa, siguiente, anterior).
+    - Mostrar información de la canción en reproducción (título, artista, portada).
+
+- **Creación de listas de reproducción**
+  - *Historia de usuario:* Como oyente, quiero crear listas personalizadas para organizar mi música.
+  - *Subtareas / Criterios:*
+    - Crear nueva lista con nombre personalizado.
+    - Añadir o eliminar canciones de la lista.
+    - Reproducir lista completa en orden o aleatorio.
+    - Guardar listas en la cuenta del usuario.
+
+- **Modo aleatorio y repetición**
+  - *Historia de usuario:* Como oyente, quiero reproducir canciones en modo aleatorio o en repetición para personalizar mi experiencia de escucha.
+  - *Subtareas / Criterios:*
+    - Activar/desactivar modo aleatorio.
+    - Activar/desactivar repetición de una canción o lista.
+    - Mantener configuración al cambiar de lista o sesión.
+
+---
+
+### RF7: Integración con herramientas de marketing
+- **Compartir contenido en redes sociales**
+  - *Historia de usuario:* Como artista, quiero compartir mis canciones y álbumes directamente en redes sociales para promocionar mi música.
+  - *Subtareas / Criterios:*
+    - Botón de compartir en plataformas como Instagram, X, Facebook, etc.
+    - Posibilidad de compartir desde el perfil o desde el reproductor.
+
+---
+
+### RF8: Sistema de retroalimentación del usuario (comentarios, valoraciones)
+- **Comentarios en canciones y álbumes**
+  - *Historia de usuario:* Como oyente, quiero dejar comentarios en las canciones y álbumes que escucho para compartir mi opinión.
+  - *Subtareas / Criterios:*
+    - Campo de texto para añadir comentario.
+    - Validar longitud y lenguaje del comentario.
+    - Mostrar comentarios con nombre del usuario y fecha.
+
+- **Valoraciones con estrellas o puntuación**
+  - *Historia de usuario:* Como oyente, quiero calificar el contenido musical para expresar mi nivel de satisfacción.
+  - *Subtareas / Criterios:*
+    - Selección de puntuación (por ejemplo, de 1 a 5 estrellas).
+    - Permitir una sola valoración por usuario.
+    - Mostrar promedio de puntuaciones y número total de valoraciones.
+
+---
+
+### RF9: Panel de control del artista con estadísticas de rendimiento
+- **Estadísticas de reproducción**
+  - *Historia de usuario:* Como artista, quiero ver cuántas veces se ha reproducido mi contenido para conocer su alcance.
+  - *Subtareas / Criterios:*
+    - Mostrar número total de reproducciones por canción/álbum.
+    - Mostrar estadísticas por día, semana, mes y año.
+
+- **Ingresos generados**
+  - *Historia de usuario:* Como artista, quiero consultar los ingresos obtenidos por ventas de mi música para llevar el control financiero.
+  - *Subtareas / Criterios:*
+    - Mostrar ingresos por canción y álbum.
+
+- **Gestión de contenido desde el panel**
+  - *Historia de usuario:* Como artista, quiero acceder a herramientas para editar, subir o eliminar contenido desde mi panel.
+  - *Subtareas / Criterios:*
+    - Accesos rápidos a subir nueva música o modificar perfiles.
+
+---
+
+### RF10: Sistema de soporte y contacto
+- **Envío correos para soporte**
+  - *Historia de usuario:* Como usuario, quiero enviar correos a soporte detallando mis problemas para recibir asistencia estructurada.
+  - *Subtareas / Criterios:*
+    - Crear correo con título y descripción del problema.
+
+- **FAQ**
+  - *Historia de usuario:* Como usuario, quiero consultar preguntas frecuentes y artículos de ayuda para resolver problemas comunes sin necesidad de contactar soporte.
+  - *Subtareas / Criterios:*
+    - Acceder a preguntas frecuentes.
+
+
+## Requisitos no funcionales
+
+Los requisitos no funcionales se debe identificar los atributos de calidad deseados del sistema (como rendimiento, seguridad, usabilidad) o las restricciones de diseño e implementación (como estándares, plataformas), para la definición de los requisitos vamos a hacer uso de tres actores:
+
+### RNF1: El sistema debe estar disponible un 90% del tiempo (alta disponibilidad)
+- **Historia de usuario:**
+  Como usuario, quiero que la plataforma esté disponible de forma continua, para poder acceder a mis contenidos y funcionalidades sin interrupciones prolongadas.
+
+- **Criterio de aceptación:**
+  - El sistema no debe estar caído más de un 10% del tiempo total en un periodo de referencia (ej. mensual).
+  - El tiempo de inactividad acumulado debe ser ≤ 72 horas en un mes.
+
+- **Subtareas / Acciones técnicas:**
+  - Implementar monitoreo del sistema para medir disponibilidad.
+
+---
+
+### RNF2: La interfaz debe ser accesible desde dispositivos móviles y de escritorio
+- **Historia de usuario:**
+  Como usuario, quiero acceder a la plataforma desde mi ordenador y mi dispositivo móvil, para poder usarla en cualquier momento y lugar sin limitaciones.
+
+- **Criterio de aceptación:**
+  - La interfaz debe adaptarse correctamente a diferentes resoluciones y tamaños de pantalla.
+  - Todas las funcionalidades deben estar disponibles tanto en escritorio como en móvil.
+  - No se deben producir errores de visualización en navegadores modernos ni en dispositivos móviles comunes.
+
+- **Subtareas / Acciones técnicas:**
+  - Implementar diseño responsive utilizando frameworks o CSS adaptativo.
+  - Probar la interfaz en navegadores principales (Chrome, Firefox, Edge, Safari).
+  - Validar compatibilidad en sistemas operativos móviles (Android e iOS).
+  - Asegurar que los menús, formularios y botones sean usables en pantallas táctiles.
+  - Realizar pruebas de accesibilidad en distintos dispositivos y resoluciones.
+
+---
+
+### RNF3: Los tiempos de respuesta no deben superar los 2 segundos para el 95% de las solicitudes
+- **Historia de usuario:**
+  Como usuario, quiero que la plataforma responda rápidamente a mis acciones, para poder navegar y utilizar sus funcionalidades sin demoras molestas.
+
+- **Criterio de aceptación:**
+  - El 95% de las solicitudes deben recibir respuesta en ≤ 2 segundos.
+  - El tiempo de respuesta máximo permitido para el 5% restante no debe superar los 5 segundos.
+  - Se debe realizar un seguimiento de métricas de rendimiento en tiempo real.
+
+- **Subtareas / Acciones técnicas:**
+  - Optimizar consultas a la base de datos y tiempos de procesamiento.
+
+---
+
+### RNF4: El sistema debe cumplir con el RGPD y respetar la privacidad del usuario
+- **Historia de usuario:**
+  Como usuario, quiero que mis datos personales estén protegidos y se gestionen conforme a la normativa, para sentirme seguro al usar la plataforma.
+
+- **Criterio de aceptación:**
+  - El tratamiento de datos debe cumplir con el Reglamento General de Protección de Datos (RGPD).
+  - El usuario debe poder aceptar o rechazar políticas de privacidad y cookies.
+  - El usuario debe tener la posibilidad de acceder, rectificar y eliminar sus datos personales.
+  - Los datos sensibles deben estar cifrados en tránsito y en almacenamiento.
+
+- **Subtareas / Acciones técnicas:**
+  - Implementar mecanismos de consentimiento informado para la recopilación de datos.
+  - Desarrollar funciones que permitan a los usuarios gestionar sus datos (acceso, rectificación, borrado).
+
+---
+
+### RNF5: Implementación de una pasarela de pago segura
+- **Historia de usuario:**
+  Como usuario, quiero que todas mis transacciones en la plataforma se realicen a través de una pasarela de pago segura y cifrada, para garantizar la protección de mis datos financieros y personales durante las compras.
+
+- **Criterios de aceptación:**
+  - Todas las operaciones de pago deben realizarse mediante conexiones seguras (HTTPS/TLS).
+  - No se permitirá el uso de conexiones no seguras (HTTP) en ningún flujo de pago o transmisión de datos sensibles.
+  - El sistema debe ofrecer confirmación de transacción exitosa o fallida de manera clara y verificable.
+
+- **Subtareas / Acciones técnicas:**
+  - Integrar una pasarela de pago (por ejemplo, Stripe, PayPal o Redsys) mediante su API segura.
+  - Configurar el servidor para usar HTTPS con certificados SSL/TLS válidos.
+  - Forzar la redirección automática de HTTP a HTTPS en todas las rutas que gestionen transacciones.
+  - Implementar validación de certificados y protocolos criptográficos actualizados (TLS 1.2 o superior).
+  - Registrar logs de transacciones y eventos de seguridad para auditorías.
+  - Probar la integración en entornos de sandbox antes del despliegue en producción.
+
+---
+
+### RNF6: El sistema debe permitir la integración continua y despliegue automatizado
+- **Historia de usuario:**
+  Como desarrollador, quiero que los cambios en el código se integren y desplieguen automáticamente, para poder entregar actualizaciones de forma rápida, segura y sin errores manuales.
+
+- **Criterio de aceptación:**
+  - Todos los commits deben ser automáticamente testeados mediante pipelines de integración continua.
+  - Los despliegues a entornos de prueba y producción deben poder realizarse de forma automatizada.
+  - Los fallos en el pipeline deben generar alertas inmediatas al equipo de desarrollo.
+
+- **Subtareas / Acciones técnicas:**
+  - Configurar un sistema de integración continua (CI) con pruebas automáticas.
+  - Configurar un sistema de despliegue continuo (CD) para entornos de prueba y producción.
+  - Integrar notificaciones automáticas para errores en el pipeline.
+  - Documentar los flujos de CI/CD y los pasos de despliegue.
+  - Realizar pruebas periódicas de la cadena de integración y despliegue.
+
+---
+
+### RNF7: Debe garantizarse la trazabilidad de los cambios y versiones de software
+- **Historia de usuario:**
+  Como desarrollador, quiero que todos los cambios y versiones del software estén registrados de manera clara, para poder identificar quién hizo cada modificación y revertir cambios si es necesario.
+
+- **Criterio de aceptación:**
+  - Todos los commits deben registrarse con autor, fecha y descripción del cambio.
+  - Cada versión del software debe tener un identificador único y un historial accesible.
+  - Debe ser posible rastrear cualquier funcionalidad hasta el commit o versión que la introdujo.
+
+- **Subtareas / Acciones técnicas:**
+  - Configurar un sistema de control de versiones (ej. Git) con buenas prácticas de commits.
+  - Etiquetar versiones y releases de forma consistente.
+  - Documentar los cambios en un changelog accesible para el equipo.
+  - Implementar herramientas de trazabilidad que relacionen incidencias, commits y versiones.
+
+---
+
+### RNF8: El sistema debe estar disponible inicialmente en español, con soporte para traducciones futuras
+- **Historia de usuario:**
+  Como usuario, quiero que la plataforma esté disponible en español y que en el futuro pueda accederse a otros idiomas, para usarla de manera cómoda independientemente del idioma que hable.
+
+- **Criterio de aceptación:**
+  - La interfaz y los contenidos iniciales deben estar completamente en español.
+  - La arquitectura del sistema debe permitir añadir otros idiomas fácilmente.
+
+- **Subtareas / Acciones técnicas:**
+  - Mantener todos los textos en archivos o bases de datos que permitan traducciones.
+  - Definir un flujo para agregar nuevos idiomas sin afectar la versión española.
+  - Realizar pruebas de visualización y compatibilidad para futuras traducciones.
+
+---
+
+### RNF9: El código debe seguir principios de diseño limpio, modular y testeado
+- **Historia de usuario:**
+  Como desarrollador, quiero que el código sea limpio, modular y testeado, para facilitar su mantenimiento, comprensión y la incorporación de nuevas funcionalidades sin introducir errores.
+
+- **Criterio de aceptación:**
+  - El código debe estar organizado en módulos o componentes con responsabilidades claras.
+  - Se deben seguir principios de diseño limpio (Clean Code) y buenas prácticas de programación.
+  - Cada módulo debe contar con pruebas unitarias y, cuando corresponda, pruebas de integración.
+  - El código debe pasar revisiones de calidad (code review) y análisis estático.
+
+- **Subtareas / Acciones técnicas:**
+  - Aplicar principios SOLID y Clean Code en toda la base de código.
+  - Escribir pruebas unitarias y de integración cubriendo la mayor parte del código crítico.
+  - Configurar herramientas de análisis de calidad de código (linters, SonarQube, etc.).
+  - Establecer un flujo de revisión de código antes de cada merge.
+  - Documentar la arquitectura y convenciones de desarrollo para el equipo.
+
