@@ -80,3 +80,115 @@ De esta forma, el proceso en **Scrum** sigue un ciclo repetitivo: *planificació
 # Definición de la idea o producto a desarrollar
 
 El producto consiste en una **plataforma digital de música** que permite a los artistas independientes publicar, gestionar y vender su contenido musical, y a los oyentes descubrir, reproducir y adquirir canciones o álbumes de forma sencilla y segura. La plataforma integrará funciones de *streaming*, gestión de precios, venta directa, promoción en redes sociales y retroalimentación de usuarios, además de ofrecer estadísticas de rendimiento que ayuden a los artistas a tomar decisiones informadas sobre su carrera. Su público objetivo son los artistas emergentes que buscan monetizar su música y los oyentes digitales que desean disfrutar de una experiencia de escucha flexible y de calidad. La propuesta de valor se basa en ofrecer una solución *todo-en-uno* que combine distribución, promoción, monetización y análisis en un entorno confiable, fluido y participativo. Para ello, el proyecto incluirá funcionalidades de registro, creación de perfiles de usuario y artista, subida y gestión de contenido, panel de control con estadísticas e ingresos, integración con redes sociales, sistemas de retroalimentación y un completo servicio de soporte mediante chat, tickets y base de conocimiento.
+
+# Definición de los requisitos
+
+## Requisitos funcionales
+Los requisitos funcionales describen las funcionalidades que debe ofrecer el sistema **Resound** para cumplir con los objetivos del proyecto y las necesidades de los usuarios.
+
+### ÉPICOS
+
+#### RF1: Registro y autenticación de usuarios (artistas y oyentes)
+- **Registro de oyente**
+  - *Historia de usuario:* Como oyente, quiero crear una cuenta con mi email para poder acceder a la plataforma.
+  - *Subtareas / Criterios:*
+    - Ingresar nombre, email y contraseña.
+    - Verificar la contraseña y usuario correctamente.
+
+- **Registro de artista**
+  - *Historia de usuario:* Como artista, quiero crear una cuenta con mis datos para poder subir música.
+  - *Subtareas / Criterios:*
+    - Ingresar nombre artístico, email y contraseña.
+    - Verificar la contraseña y usuario correctamente.
+
+- **Inicio de sesión**
+  - *Historia de usuario:* Como usuario registrado (oyente o artista), quiero iniciar sesión para acceder a mi perfil.
+  - *Subtareas / Criterios:*
+    - Ingresar email y contraseña.
+    - Validar credenciales contra la base de datos.
+
+---
+
+#### RF2: Creación y gestión de perfiles de artista
+- **Edición de perfil de artista**
+  - *Historia de usuario:* Como artista, quiero editar mi perfil para mantener mi información actualizada.
+  - *Subtareas / Criterios:*
+    - Modificar nombre artístico o imagen.
+    - Validar campos obligatorios.
+    - Guardar cambios en la base de datos.
+
+- **Visualización de perfil de artista**
+  - *Historia de usuario:* Como oyente, quiero visualizar el perfil de un artista para conocer su información y música.
+  - *Subtareas / Criterios:*
+    - Mostrar nombre artístico e imagen.
+    - Listar canciones publicadas del artista.
+
+- **Eliminación de perfil de artista**
+  - *Historia de usuario:* Como artista, quiero poder eliminar mi perfil si ya no deseo usar la plataforma.
+  - *Subtareas / Criterios:*
+    - Confirmar la acción antes de eliminar.
+    - Eliminar todos los datos asociados al perfil.
+
+---
+
+#### RF3: Subida de contenido musical (álbumes, canciones sueltas, demos)
+- **Subida de canciones sueltas**
+  - *Historia de usuario:* Como artista, quiero subir canciones individuales para que los oyentes puedan escucharlas en la plataforma.
+  - *Subtareas / Criterios:*
+    - Seleccionar archivo de audio en formato válido (mp3).
+    - Ingresar título de la canción y género.
+    - Subir portada opcional.
+    - Validar tamaño máximo permitido del archivo.
+    - Guardar la canción en el perfil del artista.
+
+- **Subida de álbumes**
+  - *Historia de usuario:* Como artista, quiero subir un álbum completo para que los oyentes puedan escuchar todas las canciones agrupadas.
+  - *Subtareas / Criterios:*
+    - Ingresar título del álbum y año de publicación.
+    - Subir portada del álbum.
+    - Subir múltiples canciones asociadas al álbum.
+    - Guardar el álbum en el perfil del artista.
+
+---
+
+#### RF4: Gestión de precios
+- **Establecer precio de canciones y álbumes**
+  - *Historia de usuario:* Como artista, quiero definir el precio de mis canciones y álbumes para poder vender mi música en la plataforma.
+  - *Subtareas / Criterios:*
+    - Ingresar precio para cada canción o álbum.
+    - Guardar el precio en la base de datos asociada al contenido.
+
+- **Modificar precios de canciones y álbumes**
+  - *Historia de usuario:* Como artista, quiero actualizar el precio de mi música para ajustar mis ventas según el mercado.
+  - *Subtareas / Criterios:*
+    - Seleccionar contenido existente.
+    - Cambiar el precio y guardar los cambios.
+
+- **Visualización de precios para oyentes**
+  - *Historia de usuario:* Como oyente, quiero ver el precio de canciones y álbumes antes de comprarlos para decidir si los adquiero.
+  - *Subtareas / Criterios:*
+    - Mostrar precio junto al contenido.
+
+---
+
+#### RF5: Venta directa de música
+- **Compra de canciones sueltas**
+  - *Historia de usuario:* Como oyente, quiero comprar canciones individuales para poder escucharlas de manera permanente.
+  - *Subtareas / Criterios:*
+    - Seleccionar la canción deseada.
+    - Realizar el pago mediante método disponible.
+    - Confirmar la compra y agregar la canción a la biblioteca del usuario.
+
+- **Compra de álbumes completos**
+  - *Historia de usuario:* Como oyente, quiero comprar un álbum completo para obtener todas las canciones de un artista en un solo pago.
+  - *Subtareas / Criterios:*
+    - Seleccionar el álbum.
+    - Ver el precio total y desglose de canciones si aplica.
+    - Realizar el pago y recibir confirmación.
+    - Agregar automáticamente todas las canciones del álbum a la biblioteca del usuario.
+
+- **Recepción de comprobante de compra**
+  - *Historia de usuario:* Como oyente, quiero recibir un comprobante de compra para tener constancia de mi transacción.
+  - *Subtareas / Criterios:*
+    - Enviar recibo o factura por correo electrónico.
+    - Mostrar confirmación de compra en la interfaz.
