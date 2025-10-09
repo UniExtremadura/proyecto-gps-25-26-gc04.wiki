@@ -1,1 +1,82 @@
-Welcome to the proyecto-gps-25-26-gc04 wiki!
+# Definición de la empresa de desarrollo software
+
+**SoundSphere Labs** es la empresa innovadora que gestiona **Resound**, una plataforma digital diseñada para artistas y sellos independientes que buscan autonomía y una relación directa con su audiencia. Inspirada en el espíritu de plataformas como *Bandcamp*, Resound se erige como un espacio equitativo donde los creadores retienen el control total sobre su música, sus precios y los derechos de autor, fomentando una comunidad genuina en torno al descubrimiento musical.
+
+Nos diferenciamos mediante una interfaz intuitiva, herramientas de marketing integradas y un modelo de *revenue share* excepcionalmente favorable para el artista, asegurando que la mayor parte de cada venta directa de discografías, merchandising y streams apoye directamente el crecimiento de las carreras musicales.
+
+En esencia, nuestra misión va más allá de la distribución: **empoderamos a los músicos para que construyan un futuro sostenible con su arte en el centro del escenario.**
+
+---
+
+# Definición del equipo de trabajo
+
+Los roles clave son: el **Product Owner** (define el “qué”), el **Scrum Master** (facilita el proceso) y el **Equipo de Desarrollo** (define el “cómo”).
+# 
+
+| **ROL**           | **TRABAJADOR**              | **COSTE/HORA** |
+|-------------------|-----------------------------|----------------|
+| *Product Owner*   | Carlos Crespo Clemente      | 25 €/h         |
+| *Scrum Master*    | Fernando Parra Salomón      | 23 €/h         |
+| *Tech Lead*       | Samuel Vivas Jiménez        | 30 €/h         |
+| *DevOps/QA*       | Pablo Calderón Gómez        | 20 €/h         |
+
+---
+
+# Identificación del modelo del proceso de desarrollo a seguir
+
+Tras analizar las necesidades específicas de nuestro proyecto, hemos identificado los siguientes requisitos clave para la selección del modelo de desarrollo:
+
+**Necesidades identificadas:**
+
+- Entorno con requisitos susceptibles a cambios frecuentes.
+- Necesidad de entregas tempranas y continuas de valor.
+- Requerimiento de retroalimentación constante del cliente.
+- Equipo multifuncional capaz de auto-organizarse.
+- Proyecto que requiere flexibilidad y capacidad de adaptación.
+
+**Modelos evaluados:**
+
+- **Cascada:** Descartado por su rigidez ante cambios y entregas tardías.
+- **Kanban:** Considerado, pero menos estructurado para nuestro tipo de proyecto.
+- **Scrum:** Seleccionado por su equilibrio entre estructura y flexibilidad.
+
+**Decisión final:**
+
+Hemos elegido **Scrum** porque nos permite adaptarnos a los cambios y entregar valor al cliente de forma iterativa e incremental.  
+Trabajaremos en ciclos de **2 semanas (sprints)**. En cada sprint, el equipo se auto-organizará para completar un conjunto de funcionalidades priorizadas por el *Product Owner*.  
+Nos reuniremos cada **3 días** para sincronizarnos.  
+Al final de cada sprint, mostraremos el trabajo terminado al cliente para obtener feedback y planificaremos cómo mejorar nuestro proceso internamente.
+
+---
+
+# Definición del proceso de desarrollo
+
+**Scrum** organiza el trabajo en iteraciones cortas llamadas **Sprints**, de entre dos y cuatro semanas de duración. Cada Sprint tiene como resultado un incremento del producto que aporta valor y que está en condiciones de ser entregado al cliente. El proceso es iterativo e incremental, lo que permite adaptarse a los cambios y mejorar de forma continua.
+
+En este marco se distinguen los siguientes roles:
+
+- **Product Owner (PO):** responsable de definir y priorizar los requisitos del producto en el **Product Backlog**, representando los intereses del cliente y usuarios.
+- **Scrum Master (SM):** actúa como facilitador, asegurando que se sigan las prácticas de Scrum y ayudando a eliminar impedimentos.
+- **Equipo de Desarrollo:** formado por profesionales multidisciplinarios que se autoorganizan para construir el producto.
+- **DevOps/QA:** garantiza la integración y despliegue continuo del software, y vela por la calidad mediante pruebas automáticas, revisión de entornos y control de versiones.
+
+**Eventos principales de Scrum:**
+
+- **Sprint Planning:** al inicio de cada Sprint para decidir qué requisitos se abordarán.
+- **Daily Scrum:** cada 3 días, máximo 15 minutos, para sincronizar el progreso.
+- **Sprint Review:** al final del Sprint, se presenta el incremento al cliente para recibir retroalimentación.
+- **Sprint Retrospective:** reflexión del equipo para acordar mejoras.
+
+**Artefactos principales:**
+
+- **Product Backlog:** lista priorizada de requisitos del producto.
+- **Sprint Backlog:** elementos seleccionados para el Sprint y plan de ejecución.
+- **Incremento:** versión funcional entregable que cumple la *Definition of Done*.
+
+De esta forma, el proceso en **Scrum** sigue un ciclo repetitivo: *planificación → ejecución → revisión → mejora continua*, con prácticas de **DevOps** y aseguramiento de la calidad que aumentan la fiabilidad y eficiencia del desarrollo.
+
+---
+
+# Definición de la idea o producto a desarrollar
+
+El producto consiste en una **plataforma digital de música** que permite a los artistas independientes publicar, gestionar y vender su contenido musical, y a los oyentes descubrir, reproducir y adquirir canciones o álbumes de forma sencilla y segura. La plataforma integrará funciones de *streaming*, gestión de precios, venta directa, promoción en redes sociales y retroalimentación de usuarios, además de ofrecer estadísticas de rendimiento que ayuden a los artistas a tomar decisiones informadas sobre su carrera. Su público objetivo son los artistas emergentes que buscan monetizar su música y los oyentes digitales que desean disfrutar de una experiencia de escucha flexible y de calidad. La propuesta de valor se basa en ofrecer una solución *todo-en-uno* que combine distribución, promoción, monetización y análisis en un entorno confiable, fluido y participativo. Para ello, el proyecto incluirá funcionalidades de registro, creación de perfiles de usuario y artista, subida y gestión de contenido, panel de control con estadísticas e ingresos, integración con redes sociales, sistemas de retroalimentación y un completo servicio de soporte mediante chat, tickets y base de conocimiento.
