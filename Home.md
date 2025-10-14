@@ -441,3 +441,118 @@ Para los requisitos no funcionales, hemos optado por una especificación cuantif
 
 Esta granularidad adecuada nos permitirá realizar una validación efectiva mediante pruebas de rendimiento, seguridad y usabilidad, asegurando que el sistema cumple con los atributos de calidad esperados.
 
+# Reuniones
+
+## 📝 ACTA PRIMERA REUNIÓN DIARIA SCRUM - PROYECTO RESOUND
+
+**Fecha:** 02/10/2025  
+**Sprint:** 1  
+**Día del Sprint:** 4 de 7  
+
+### 👥 Asistentes
+- **Fernando Parra Salomón** (Scrum Master)  
+- **Carlos Crespo Clemente** (Product Owner)  
+- **Pablo Calderón Gómez** (DevOps/QA)  
+
+---
+
+### 🚀 Actualizaciones
+
+Durante la presente reunión se ha verificado y dado por formalmente concluidas las siguientes fases críticas de planificación:
+
+#### 🔹 Análisis de Dependencias entre Requisitos
+Se ha finalizado el mapeo completo de las relaciones de precedencia e interdependencias entre todos los requisitos funcionales y no funcionales, estableciendo las secuencias de desarrollo óptimas.
+
+#### 🔹 Priorización del Product Backlog
+Se ha completado el proceso de jerarquización de todos los ítems del backlog, resultando en una lista priorizada y consensuada que guiará el desarrollo iterativo.
+
+#### 🔹 Estimación de Esfuerzo
+El equipo de desarrollo ha culminado la estimación detallada empleando el sistema de *story points*, proporcionando una base métrica sólida para la planificación de capacidades y la asignación de tareas en los sprints subsiguientes.
+
+### 📌 Compromisos para la Próxima Reunión
+
+Para la próxima reunión, el equipo se ha comprometido a avanzar en las siguientes actividades críticas de planificación:
+
+- Realizar el cálculo del esfuerzo requerido por el equipo para cada requisito y funcionalidad.  
+- Elaborar la estimación global del proyecto considerando alcance y recursos.  
+- Definir la planificación temporal del proyecto, adaptada al proceso de desarrollo Scrum con sprints de 1 semana.  
+- Calcular el coste total del proyecto basado en los costes horarios del equipo y las estimaciones de esfuerzo.  
+
+---
+
+### 📅 Próxima Reunión Diaria
+
+**Fecha:** 04/10/2025  
+**Hora:** 10:00 AM  
+**Duración:** 15 minutos máximo  
+
+---
+
+## 📝 ACTA SEGUNDA REUNIÓN DIARIA SCRUM - PROYECTO RESOUND
+
+**Fecha:** 04/10/2025  
+**Hora:** 17:30 AM  
+**Duración:** 120 minutos  
+
+### 👥 Asistentes
+- **Fernando Parra Salomón** (Scrum Master)  
+- **Carlos Crespo Clemente** (Product Owner)  
+- **Pablo Calderón Gómez** (DevOps/QA)  
+- **Samuel Vivas Jiménez** (Tech Lead)  
+
+---
+
+### 🚀 Actualizaciones
+
+#### 🔹 Cálculo de Esfuerzo por Requisito
+Se ha finalizado el cálculo detallado del esfuerzo (en horas/hombre) para cada requisito y funcionalidad, utilizando como base los *story points* asignados.
+
+#### 🔹 Estimación Global del Proyecto
+Se ha elaborado una estimación global que considera el alcance total priorizado y la capacidad del equipo, estableciendo una previsión de sprints necesarios.
+
+#### 🔹 Cálculo del Coste Total
+Basándose en las estimaciones de esfuerzo y los costes horarios del equipo, se ha calculado el coste total proyectado del proyecto.
+
+### 📌 Compromisos para la Próxima Reunión
+
+Para la siguiente reunión se realizará la **migración del proyecto a Project Libre** y se llevará a cabo la **revisión de toda la documentación**.
+
+---
+
+### 📅 Próxima Reunión Diaria
+
+**Fecha:** 08/10/2025  
+**Hora:** 17:30 AM  
+**Duración:** 120 minutos  
+
+---
+
+## 📝 ACTA TERCERA REUNIÓN DIARIA SCRUM - PROYECTO RESOUND
+
+**Fecha:** 08/10/2025  
+**Hora de Inicio:** 17:30 AM  
+**Duración:** 120 minutos  
+
+### 👥 Asistentes
+- **Fernando Parra Salomón** (Scrum Master)  
+- **Carlos Crespo Clemente** (Product Owner)  
+- **Pablo Calderón Gómez** (DevOps/QA)  
+- **Samuel Vivas Jiménez** (Tech Lead)  
+
+---
+
+### 🚀 Actualizaciones y Discusión
+
+#### 🔹 Migración a Project Libre
+Se ha finalizado la migración a *Project Libre*. El equipo verificó que la información de esfuerzos y dependencias se reflejara correctamente.
+
+#### 🔹 Revisión de Documentación
+Se confirmó que los documentos están completos, son consistentes entre sí y se almacenan en el repositorio designado.
+
+---
+
+### 📅 Próxima Reunión Diaria
+
+**Fecha:** 15/10/2025  
+**Hora:** 17:30 AM  
+**Duración:** 120 minutos
