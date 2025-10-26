@@ -556,3 +556,79 @@ Se confirmó que los documentos están completos, son consistentes entre sí y s
 **Fecha:** 15/10/2025  
 **Hora:** 17:30 AM  
 **Duración:** 120 minutos
+
+## 📝 ACTA CUARTA REUNIÓN DIARIA SCRUM - PROYECTO RESOUND
+
+**Fecha:** 15/10/2025  
+**Hora de Inicio:** 17:30 AM  
+**Duración:** 120 minutos  
+
+### 👥 Asistentes
+- **Fernando Parra Salomón** (Scrum Master)  
+- **Carlos Crespo Clemente** (Product Owner)  
+- **Pablo Calderón Gómez** (DevOps/QA)  
+- **Samuel Vivas Jiménez** (Tech Lead)  
+
+---
+
+### 🚀 Actualizaciones y Discusión
+
+#### 🔹 Uso de Épicas
+Se han creado épicas en JIRA para agrupar tareas relacionadas y facilitar el seguimiento del avance por funcionalidades principales.
+
+#### 🔹 Subtareas
+Se ha establecido la creación de subtareas para detallar acciones específicas y dividir el trabajo entre varios miembros del equipo.
+
+#### 🔹 Sprints
+Se implementó la planificación en 3 Sprints de 1 semana cada uno y en ellos implementamos las tareas respectivas.
+
+#### 🔹 Tareas de Gestión
+Se incluyeron las tareas de gestión(Sprint Grooming,Planning,Review;Retrospective) en cada sprint.
+
+#### 🔹 Inclusión de descripciones de tareas
+Se ha incluido en la descripción de cada tarea su respectiva historia de usuario.
+
+---
+
+### 📅 Próxima Reunión Diaria
+
+**Fecha:** 22/10/2025  
+**Hora:** 17:30 AM  
+**Duración:** 120 minutos
+
+## 📝 ACTA QUINTA REUNIÓN DIARIA SCRUM - PROYECTO RESOUND
+
+**Fecha:** 22/10/2025  
+**Hora de Inicio:** 17:30 AM  
+**Duración:** 120 minutos  
+
+### 👥 Asistentes
+- **Fernando Parra Salomón** (Scrum Master)  
+- **Carlos Crespo Clemente** (Product Owner)  
+- **Pablo Calderón Gómez** (DevOps/QA)  
+- **Samuel Vivas Jiménez** (Tech Lead)  
+
+---
+
+### 🚀 Actualizaciones y Discusión
+
+#### 🔹 Uso de Links para Secuenciar Tareas
+Se han utilizado enlaces entre tareas en JIRA para establecer dependencias y definir el orden lógico de ejecución.
+
+#### 🔹 Uso de Labels para Agrupar Tareas
+Se implementaron etiquetas (labels) para clasificar y filtrar tareas según su tipo, módulo o prioridad, facilitando la búsqueda y organización.
+
+#### 🔹 Codificación en los Nombres para Ordenar y Agrupar Tareas
+Se aplicó un sistema de codificación en los nombres de las tareas para identificar fácilmente su relación con épicas o componentes específicos. (RF 1 / RF 1.1/ RF 2 / etc…)
+
+#### 🔹 Informe de Entrega
+Se elaboró el informe correspondiente a la entrega, detallando el progreso realizado.
+
+---
+
+### 📅 Próxima Reunión Diaria
+
+**Fecha:** 29/10/2025  
+**Hora:** 17:30 AM  
+**Duración:** 120 minutos
+
