@@ -632,7 +632,7 @@ Se elaboró el informe correspondiente a la entrega, detallando el progreso real
 **Hora:** 17:30 AM  
 **Duración:** 120 minutos
 
-# Distribución de trabajo en Jira
+# Distribución de trabajo
 
 En la planificación del proyecto en Jira, hemos distribuido las tareas de forma equitativa entre los cuatro integrantes del grupo, priorizando el equilibrio en la carga de trabajo y la eficiencia en el desarrollo. Para lograrlo, dividimos el proyecto en fases claras —frontEnd, Testing, tareas de gestión, backEnd y base de datos—, asignando a cada persona responsabilidades específicas dentro de cada etapa, de modo que todos participen de manera activa en diferentes aspectos del proceso. Además, establecimos duraciones distintas según la complejidad y la dependencia de cada tarea: aquellas que requieren más coordinación o revisión, tienen una duración mayor, mientras que las actividades más simples o autónomas cuentan con plazos más cortos. Esta organización nos permitió mantener una distribución justa del tiempo y las responsabilidades, fomentando el trabajo colaborativo y asegurando que todos los integrantes aporten de manera equilibrada al avance del proyecto. Asimismo, las reuniones o procesos Scrum no tienen una persona asignada en específico, ya que todos los integrantes deben participar para mantener una comunicación constante y una visión compartida del progreso.
 
