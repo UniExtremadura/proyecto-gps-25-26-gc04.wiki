@@ -632,7 +632,35 @@ Se elaboró el informe correspondiente a la entrega, detallando el progreso real
 **Hora:** 17:30 AM  
 **Duración:** 120 minutos
 
-# Distribución de trabajo
+# Migración y gestión del proyecto en JIRA
+El objetivo de este trabajo es trasladar la planificación del proyecto desarrollado en la práctica 1 a la herramienta JIRA, con el fin de gestionar de forma más profesional el proceso de desarrollo y control del progreso.
+JIRA es una herramienta ampliamente utilizada en entornos ágiles para la gestión de proyectos de software, permitiendo organizar tareas, controlar sprints, establecer relaciones entre actividades y analizar métricas de rendimiento.
+
+### Creación y configuración del proyecto
+En primer lugar, se procedió a la creación de la organización y del proyecto en JIRA.
+El proyecto se configuró con el nombre gc04-GPS25, estableciendo el tipo de proyecto de software gestionado por el equipo y con metodología Scrum.
+Durante esta etapa se configuraron los permisos, la visibilidad de los tableros y las categorías de tareas.
+
+### Migración desde ProjectLibre
+ 
+Tras esto, se procedió a la migración del proyecto a la herramienta JIRA dese projectLibre, se utilizaron las épicas como una forma de estructurar y organizar los grandes bloques funcionales del sistema, un escalón por debajo si definieron las historias de usuario, cada una de ellas definiendo una de las funcionalidades a implementar y compuesta a su vez por subtareas, siendo estas, el nivel más bajo.
+
+Durante este proceso se cometieron algunos errores durante la migración, lo que conllevó que se generasen tareas innecesarias o erróneas, que posteriormente ha habido que eliminar, lo que conllevo que el número del ID de cada tarea no se corresponda con el número total de tareas implementadas en la versión final.
+
+Con el fin de mantener la trazabilidad entre los requisitos, las historias de usuario… se adoptó un sistema de codificación estandarizado para los elementos creados en JIRA, siendo el formato seguido el siguiente: 
+* Las tareas épicas fueron nombras RF-X, siedo X el número que las identifica
+* Las historias de usuario se nombraron como RF-X.X, asociadas directamente a la épica correspondiente.
+* Las subtareas pertenecen directamente a una historia de usuario, por lo que no siguen esta codificación.
+
+Para mejorar la organización y el filtrado de las tareas, se utilizaron etiquetas o labels que permitieron clasificar las actividades según su naturaleza o área de trabajo. Se emplearon etiquetas como backend, frontend, database o tarea de gestión.
+Otro aspecto relevante en la gestión del proyecto fue el uso de enlaces o links entre tareas, que permitieron representar las dependencias existentes entre diferentes actividades, por ejemplo registro de oyente bloquea inicio de sesión.
+
+### Distribución de trabajo
 
 En la planificación del proyecto en Jira, hemos distribuido las tareas de forma equitativa entre los cuatro integrantes del grupo, priorizando el equilibrio en la carga de trabajo y la eficiencia en el desarrollo. Para lograrlo, dividimos el proyecto en fases claras —frontEnd, Testing, tareas de gestión, backEnd y base de datos—, asignando a cada persona responsabilidades específicas dentro de cada etapa, de modo que todos participen de manera activa en diferentes aspectos del proceso. Además, establecimos duraciones distintas según la complejidad y la dependencia de cada tarea: aquellas que requieren más coordinación o revisión, tienen una duración mayor, mientras que las actividades más simples o autónomas cuentan con plazos más cortos. Esta organización nos permitió mantener una distribución justa del tiempo y las responsabilidades, fomentando el trabajo colaborativo y asegurando que todos los integrantes aporten de manera equilibrada al avance del proyecto. Asimismo, las reuniones o procesos Scrum no tienen una persona asignada en específico, ya que todos los integrantes deben participar para mantener una comunicación constante y una visión compartida del progreso.
+
+A continuación se muestra el Diagrama de flujo acumulado, generado por Jira, el cuál muestra los estados de las actividades con el tiempo. Esto ayuda a identificar cuellos de botella potenciales que tienen que investigarse.
+
+<img src="https://github.com/user-attachments/assets/92d2f1e9-b89b-4cba-8229-f822b9d25f33" alt="Diagrama de flujo acumulado" width="700"/>
+
 
