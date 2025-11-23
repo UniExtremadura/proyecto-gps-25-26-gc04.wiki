@@ -726,7 +726,8 @@ Para estimar el esfuerzo necesario para desarrollar cada historia de usuario, el
 
 #Diagrama de Precedencias
 
-<img width="2253" height="1213" alt="Captura de pantalla 2025-11-23 184544" src="https://github.com/user-attachments/assets/f5e3862f-fc13-42a5-a719-febba70e9973" />
+<img src="/mnt/data/b33ab293-0f94-4ee4-8bbd-636877f606ce.png" width="2253" height="1213" />
+
 
 
 
