@@ -660,8 +660,8 @@ Completar la plataforma con funciones sociales, métricas avanzadas y mejorar la
 ## Diagrama de Flujo del Proceso
 El flujo sigue este ciclo:
 
-1. **Product Backlog:** El PO prioriza las historias de usuario.  
-2. **Sprint Planning:** El equipo selecciona tareas del backlog para el Sprint de 1 semana.  
+1. **Product Backlog/Sprint Grooming:** El PO prioriza las historias de usuario.  
+2. **Sprint Planning:** El equipo selecciona tareas del backlog para el Sprint de 1 semana. 
 3. **Sprint (1 semana):**  
    - El equipo desarrolla las tareas.  
    - Reunión de sincronización (cada 3 días) para revisar avances y bloqueos.  
