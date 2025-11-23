@@ -947,4 +947,92 @@ A continuación se muestra el Diagrama de flujo acumulado, generado por Jira, el
 
 <img src="https://github.com/user-attachments/assets/92d2f1e9-b89b-4cba-8229-f822b9d25f33" alt="Diagrama de flujo acumulado" width="700"/>
 
+# Documentación de Sprints – Proyecto RESOUND
+
+## Sprint 1 — Registro, Contenido y Comercio (29/10/25 – 5/11/25)
+**Duración:** 1 semana  
+**Capacidad del equipo:** 35 horas  
+**Meta principal:** Habilitar funciones básicas para que oyentes y artistas puedan registrarse, iniciar sesión y comenzar a interactuar con contenido musical inicial.
+
+### 1. Sprint Grooming
+- Sesión para refinar y ajustar los requisitos, incluyendo tareas de gestión MGT SPR 1.  
+- Actualización de nombres de Historias de Usuario:
+  - RF-2.1 → Visualización y Modificación de perfil de Artista  
+  - RF-2.2 → Visualización y Modificación de perfil de Oyente
+
+### 2. Sprint Planning
+- Se seleccionaron HU cuya estimación total coincidió con la capacidad del equipo (35h).  
+- Funcionalidades incluidas:
+  - RF-1.x: Autenticación  
+  - RF-3.x: Subida de contenido musical  
+  - RF-4.2 y RF-4.3: Gestión de precios  
+  - RF-5.x: Transacciones iniciales  
+- Desglose en subtareas asociadas a IDs de Jira, asegurando trazabilidad completa en Git.
+
+### 3. Sprint Retrospective
+**Problemas detectados:**
+- Estimación optimista y sobrecarga de tareas generales.  
+- Retrasos iniciales por setup de entorno y bloqueos por dependencias.
+
+**Acciones de mejora:**
+- Ajustar estimaciones de tiempo más realistas.  
+- Reasignar recursos del equipo entre tareas.
+
+### 4. Sprint Review
+- Formalizado el 12/11/25.  
+- Historias de Usuario FINALIZADAS:
+  - RF-1.1, RF-1.2, RF-1.3: Registro de oyente, artista e inicio de sesión.  
+  - RF-3.1, RF-3.2: Subida de canciones sueltas y álbumes.  
+
+---
+
+## Sprint 2 — Compra, Listas de Reproducción, Gestión de Perfiles y Soporte (5/11/25 – 12/11/25)
+**Meta del sprint:** Completar gestión de perfiles, transacciones/ precios pendientes del S1 y empezar funcionalidades de reproducción/listas.
+
+### 1. Sprint Grooming
+- Fecha: 5/11/25, duración 1 hora.  
+- Cambios realizados:
+  - Eliminación de RF-4.1 (precio de canciones y álbumes) del backlog.  
+  - Ampliación y renombramiento de RF-2.x para incluir visualización y modificación de perfil de Oyente.  
+  - Movimiento de tareas entre sprints debido a retrasos.
+
+### 2. Sprint Planning 2
+- Meta: Completar gestión de perfiles, precios pendientes y comenzar funcionalidades de reproducción/listas.  
+- Tareas seleccionadas:
+  - RF-4.2 y RF-4.3: Modificación y Visualización de Precios  
+  - RF-5.1 y RF-5.2: Compra de canciones y álbumes  
+  - RF-2.1 y RF-2.2: Visualización y Modificación de Perfil
+
+### 3. Sprint Retrospective
+**Problemas identificados:**
+- Continuación de retrasos por integración de microservicios y ajustes de herramientas.
+
+**Acciones de mejora:**
+- Reasignación de personal entre tareas críticas.  
+- Ajuste de estimaciones de tiempo más realistas.  
+- Movilización de tareas al Sprint 3.
+
+### 4. Sprint Review
+- Fecha de cierre formal: 22/11/25.  
+- Resultados:
+  - RF-4.x / RF-5.x: Cerradas entre 3 y 4/11
+  - RF-2.1 / RF-2.2: Completadas 10/11 
+- Conclusión: Se completó el núcleo de la funcionalidad de gestión de usuarios y validación del modelo de negocio.
+
+---
+
+## Sprint 3 — Redes Sociales, Retroalimentación, Panel y Reproducción (12/11/25 – 28/11/25)
+**Meta del Sprint:** Completar funcionalidades de reproducción avanzada (aleatorio/repetición) e interacción del oyente (valoraciones y comentarios).
+
+### 1. Capacidad y Duración
+- Duración Planificada: 22/11 – 28/11  
+- Capacidad del Equipo: Ajustada según retrospectivos previos  
+- ID de Gestión de Planning: GC04GPS25-120 MGT SPR 3
+
+### 2. Sprint Backlog 3
+- Compuesto por tareas de cierre de Épicas 5, 6, 7, 8, 9 y 10, incluyendo tareas movidas del Sprint 2.
+
+### 3. Tareas de Gestión No Realizadas
+- Algunas tareas permanecen en estado **EN CURSO** o con fechas de cierre extendidas, por lo que no se documentarán ni completarán dentro del plazo original.
+
 
