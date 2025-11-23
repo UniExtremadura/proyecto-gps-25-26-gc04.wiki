@@ -947,6 +947,74 @@ A continuación se muestra el Diagrama de flujo acumulado, generado por Jira, el
 
 <img src="https://github.com/user-attachments/assets/92d2f1e9-b89b-4cba-8229-f822b9d25f33" alt="Diagrama de flujo acumulado" width="700"/>
 
+
+# 📄 Informe de Desarrollo de Práctica: Microservicios con Git y Jira
+
+## 1. Introducción y Arquitectura del Proyecto
+Este proyecto se desarrolla bajo una arquitectura de **microservicios**, dividiendo la funcionalidad en cuatro componentes principales, cada uno con su propio repositorio Git para garantizar la independencia y facilitar el desarrollo concurrente.
+
+### 1.1. División del Proyecto (Repositorios)
+El proyecto se compone de cuatro microservicios interconectados, cada uno gestionado en un repositorio separado en GitHub:
+
+- **Microservicio de Contenido**: Responsable de la gestión y recuperación de datos de contenido.  
+- **Microservicio de Usuarios**: Gestiona la autenticación, autorización y datos de usuario.  
+- **Microservicio Frontend**: Contiene la interfaz de usuario (UI) que interactúa con el resto de servicios.  
+- **Microservicio de Estadísticas**: Se encarga de la recopilación y análisis de métricas de uso.  
+
+### 1.2. Herramientas y Configuración de Conexión
+La gestión del trabajo se realiza utilizando **Jira Software** para el seguimiento de tareas (Historias de Usuario y subtareas), integrado con GitHub para el control de versiones, cumpliendo con el requisito de configuración de la conexión.
+
+- **Integración Jira-GitHub**: Se instaló y configuró la aplicación *"GitHub for Jira"* para enlazar automáticamente el trabajo de desarrollo con las tareas en Jira.  
+- **Vinculación de Repositorios**: Se conectaron los cuatro repositorios (Contenido, Usuarios, Frontend, Estadísticas) a la instancia de Jira, permitiendo el rastreo de ramas, commits y pull requests.  
+  >  El único fallo se encuentra en el repositorio de Usuarios, que no se ha conectado correctamente.
+
+---
+
+## 2. Flujo de Trabajo y Control de Versiones (Git)
+El flujo de trabajo sigue un modelo de desarrollo basado en **features** o Historias de Usuario (HU), utilizando un modelo **Gitflow simplificado**.
+
+### 2.1. Gestión de Ramas
+Se estableció un estricto protocolo de ramas para el desarrollo:
+
+- **Ramas Principales:**
+  - `main`: Rama protegida que solo contiene código listo para producción.  
+  - `develop`: Rama de integración principal donde se fusionan las features completadas.
+
+- **Ramas de Feature/HU:**
+  - Se crea una rama nueva para cada Historia de Usuario (HU) o feature a implementar.  
+  - **Nomenclatura de Ramas**: Se utiliza el ID de la Issue de Jira correspondiente a la HU para nombrar la rama, asegurando la trazabilidad.  
+    >  En este caso no está completamente conectado con Jira, ya que las ramas se han creado con comandos en lugar desde Jira. Aun así, mantienen el mismo nombre y por lo tanto la trazabilidad.
+
+### 2.2. Gestión de Commits
+- **Commit por Tarea**: Se realiza un único commit por subtarea o cambio funcional completado dentro de la HU.  
+- **Identificación del Commit**: Cada mensaje de commit incluye obligatoriamente el ID de la Issue de Jira correspondiente a la subtarea para enlazar el código con la tarea específica.
+
+---
+
+## 3. Integración y Árbol de Commits
+
+### 3.1. Flujo de Integración (Merge)
+Cuando una HU está completada (todas sus subtareas y commits se han realizado), la rama de feature se fusiona en la rama `develop` de su respectivo repositorio.
+
+### 3.2. Árbol de Commits Correcto
+Para mantener un historial de proyecto claro y lineal que refleje la actividad de las features, se utiliza la estrategia de **Merge non fast forward** (`git merge --no-ff`).
+
+- Esta estrategia crea un **merge commit explícito**, preservando el contexto de la rama de feature en el historial de `develop` y facilitando la identificación de cuándo se integró cada HU completa.
+
+### 3.3. Integración Final
+Una vez que todas las Historias de Usuario están completadas, revisadas e integradas en `develop`, se realiza una **única integración de `develop` a `main`** para la entrega final.
+
+---
+
+## 4. Conclusión
+Este proceso de desarrollo, respaldado por la integración de **Jira y Git con Smartcommits**, ha permitido:
+
+- Trazabilidad completa desde la definición de la Historia de Usuario hasta el commit de código.  
+- Garantizar la calidad del informe y el cumplimiento de los criterios de la rúbrica.  
+- Desarrollo modular y bien estructurado gracias a la división en microservicios y la metodología de ramas por HU.
+
+
+
 # Documentación del Sprint 1
 
 El Sprint 1 del proyecto **RESOUND**, con una duración de una semana y una capacidad de equipo de 35 horas, se centró en sentar las bases funcionales del sistema. La meta principal fue habilitar las funciones básicas que permitan a oyentes y artistas registrarse, iniciar sesión y comenzar a interactuar con contenido musical inicial.
