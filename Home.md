@@ -684,6 +684,22 @@ Para los requisitos no funcionales, hemos optado por una especificación cuantif
 
 Esta granularidad adecuada nos permitirá realizar una validación efectiva mediante pruebas de rendimiento, seguridad y usabilidad, asegurando que el sistema cumple con los atributos de calidad esperados.
 
+# Prioridades del Backlog
+
+Los requisitos en el backlog se dividen en tres niveles de prioridad: **Alta (High)**, **Media (Medium)** y **Baja (Low)**.
+
+- **Prioridad Alta (High):**  
+  Son los elementos más críticos y urgentes, esenciales para la funcionalidad básica del sistema o para resolver problemas que bloquean su uso. Deben abordarse de inmediato.  
+  *Ejemplos:* autenticación, registro y subida de contenido.
+
+- **Prioridad Media (Medium):**  
+  Representan funcionalidades importantes o mejoras que aportan valor al producto, pero no son imprescindibles para el lanzamiento inmediato o el uso continuo. Se trabajarán después de las de prioridad alta.  
+  *Ejemplos:* edición de perfiles, recepción de comprobantes de compra.
+
+- **Prioridad Baja (Low):**  
+  Son elementos que pueden posponerse, como refinamientos o integraciones secundarias, que se realizarán si el tiempo y los recursos lo permiten.
+
+
 # Reuniones
 
 ## 📝 ACTA PRIMERA REUNIÓN DIARIA SCRUM - PROYECTO RESOUND
