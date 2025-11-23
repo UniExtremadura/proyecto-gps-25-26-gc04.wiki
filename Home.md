@@ -699,6 +699,31 @@ Los requisitos en el backlog se dividen en tres niveles de prioridad: **Alta (Hi
 - **Prioridad Baja (Low):**  
   Son elementos que pueden posponerse, como refinamientos o integraciones secundarias, que se realizarán si el tiempo y los recursos lo permiten.
 
+# Estimación del Esfuerzo
+
+Para estimar el esfuerzo necesario para desarrollar cada historia de usuario, el equipo empleó la técnica de **Planning Poker**. Este método permite obtener estimaciones consensuadas de manera colaborativa, evitando que una sola opinión influya en el resto.
+
+## Proceso seguido
+
+1. **Análisis inicial de cada historia**  
+   Antes de estimar, el equipo revisaba el contenido de la historia de usuario para asegurarse de que todos comprendían qué se debía implementar. Cuando surgían dudas, se aclaraban en ese momento para evitar confusiones posteriores.
+
+2. **Breve discusión técnica**  
+   Se comentaban aspectos relevantes como:  
+   - Complejidad técnica  
+   - Dependencias con otras tareas  
+   - Posibles riesgos o casos particulares  
+   - Trabajo adicional necesario (pruebas, validaciones, integración, etc.)
+
+3. **Selección de estimaciones**  
+   Cada miembro del equipo elegía de manera individual una carta con un número que representaba las horas que creíamos que tardaríamos en implementar ese requisito.
+
+4. **Revelación simultánea de las cartas**  
+   Las estimaciones se mostraban al mismo tiempo para asegurar que cada persona diera su opinión sin estar influenciada por la de los demás.
+
+5. **Revisión de discrepancias**  
+   Cuando había diferencias significativas entre las estimaciones, se comentaban las razones. Esto normalmente permitía identificar aspectos que algunos miembros no habían considerado. Tras la discusión, se realizaba una nueva votación hasta llegar a un acuerdo.
+
 
 # Reuniones
 
