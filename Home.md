@@ -92,6 +92,18 @@ El objetivo de la **Definition of Ready (DoR)** es garantizar que cualquier hist
 4. **Viabilidad técnica**: La historia es técnicamente viable y se puede implementar sin bloqueos significativos.  
 5. **Dependencias identificadas y resueltas**: Todas las dependencias externas (tecnológicas, de diseño o de negocio) están identificadas y, en la medida de lo posible, resueltas.
 
+# Definition of Done (DoD)
+
+El objetivo de la **Definition of Done (DoD)** es asegurar que cualquier historia de usuario o ítem del backlog se considere completado solo cuando cumple con los estándares de calidad y todos los criterios establecidos.
+
+## Criterios que lo garantizan
+
+1. **Código implementado y conforme**: Todo el código ha sido implementado y cumple con los criterios de aceptación definidos para esa historia de usuario.  
+2. **Documentación actualizada**: Se ha actualizado la documentación técnica y/o de usuario según corresponda.  
+3. **Integración y despliegue**: Los cambios han sido integrados en la rama principal del repositorio y, si aplica, desplegados en entornos de pruebas o integración continua.  
+4. **Sin errores pendientes**: No existen errores, incidencias o defectos pendientes relacionados con la historia.
+
+
 # Definición de los requisitos
 
 ## Requisitos funcionales
