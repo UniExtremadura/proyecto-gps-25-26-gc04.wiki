@@ -724,6 +724,11 @@ Para estimar el esfuerzo necesario para desarrollar cada historia de usuario, el
 5. **Revisión de discrepancias**  
    Cuando había diferencias significativas entre las estimaciones, se comentaban las razones. Esto normalmente permitía identificar aspectos que algunos miembros no habían considerado. Tras la discusión, se realizaba una nueva votación hasta llegar a un acuerdo.
 
+#Diagrama de Precedencias
+
+<img width="2253" height="1213" alt="Captura de pantalla 2025-11-23 184544" src="https://github.com/user-attachments/assets/f5e3862f-fc13-42a5-a719-febba70e9973" />
+
+
 
 # Reuniones
 
