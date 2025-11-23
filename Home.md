@@ -1030,9 +1030,10 @@ El análisis de los informes revela que el proyecto enfrentó un fuerte desajust
 - A pesar de la estabilización, el retraso acumulado ha provocado que numerosas funcionalidades clave de **reproducción y valoración** (RF-6.x, RF-8.x) se encuentren en estado **EN CURSO** en el Sprint 3.  
 - Esto indica que el proyecto **está fuera de su calendario original** y requiere atención para cumplir los plazos futuros.
 
-<img width="2478" height="1028" alt="image" src="https://github.com/user-attachments/assets/3d5f53bc-53a8-4606-be97-99a2d8d6092d" />
-<img width="2478" height="1152" alt="image" src="https://github.com/user-attachments/assets/6eecf6d6-e4c2-4ce6-a57f-c9d6452b0e47" />
-<img width="2402" height="860" alt="image" src="https://github.com/user-attachments/assets/9800b912-16f2-464b-a099-677ec9619482" />
+<img src="https://github.com/user-attachments/assets/3d5f53bc-53a8-4606-be97-99a2d8d6092d" alt="Imagen 1" width="1200">
+<img src="https://github.com/user-attachments/assets/6eecf6d6-e4c2-4ce6-a57f-c9d6452b0e47" alt="Imagen 2" width="1200">
+<img src="https://github.com/user-attachments/assets/9800b912-16f2-464b-a099-677ec9619482" alt="Imagen 3" width="1200">
+
 
 
 # Documentación del Sprint 1
