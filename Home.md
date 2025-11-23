@@ -1154,3 +1154,117 @@ La planificación del Sprint 3 se lleva a cabo inmediatamente después del cierr
 ## 4. Tareas de Gestión No Realizadas
 - Debido a que el Sprint 3 no ha podido completarse dentro del plazo planificado (muchas tareas en estado **EN CURSO** o con fechas de cierre lejanas al 28 de noviembre), algunas tareas de gestión no se realizarán ni se documentarán.
 
+# 📝 Actas de Reuniones Diarias Scrum – Proyecto RESOUND
+
+---
+
+## ACTA SEXTA REUNIÓN DIARIA SCRUM
+**Fecha:** 29/10/2025  
+**Hora de Inicio:** 17:30 AM  
+**Duración:** 120 minutos  
+
+### 👥 Asistentes
+- Fernando Parra Salomón (Scrum Master)  
+- Carlos Crespo Clemente (Product Owner)  
+- Pablo Calderón Gómez (DevOps/QA)  
+- Samuel Vivas Jiménez (Tech Lead)  
+
+### 🚀 Actualizaciones y Discusión
+- **Inicio Oficial del Proyecto:** Confirmación del comienzo del proyecto, definición de objetivos generales, alcance inicial y metodología de trabajo.  
+- **Revisión de la Visión del Producto:** Repaso de características básicas y necesidades que busca cubrir el producto.  
+- **Definición Inicial del Backlog:** Organización preliminar de los primeros requisitos en el backlog.  
+- **Planificación del Entorno de Trabajo:** Configuración inicial de herramientas: repositorio, tablero de tareas, documentación compartida y entorno de desarrollo.  
+- **Organización del Primer Sprint:** Discusión sobre tareas básicas de configuración, análisis y diseño a abordar en los primeros días.  
+
+**📅 Próxima Reunión Diaria:** 05/11/2025, 17:30 AM, Duración 120 minutos  
+
+---
+
+## ACTA SÉPTIMA REUNIÓN DIARIA SCRUM
+**Fecha:** 05/11/2025  
+**Hora de Inicio:** 17:30 PM  
+**Duración:** 120 minutos  
+
+### 👥 Asistentes
+- Fernando Parra Salomón (Scrum Master)  
+- Carlos Crespo Clemente (Product Owner)  
+- Pablo Calderón Gómez (DevOps/QA)  
+- Samuel Vivas Jiménez (Tech Lead)  
+
+### 🚀 Actualizaciones y Discusión
+- **Revisión del Estado del Sprint 1 (29 Oct – 5 Nov):** Sprint 1 no completado satisfactoriamente.  
+- **Causa y Análisis del Retraso:**
+  - Configuración Inicial: Setup del entorno y herramientas tomó más tiempo del estimado.  
+  - Bloqueos por Dependencias: Retrasos por espera de resolución de dependencias.  
+- **Estado Actual de las Tareas (En Desarrollo):**
+  - RF-1.1 Registro de oyente  
+  - RF-1.2 Registro de artista  
+  - RF-1.3 Inicio de sesión  
+  - RF-3.1 Subida de canciones sueltas  
+  - RF-3.2 Subida de álbumes  
+
+**Acciones:** Ajuste de estimaciones de tiempo y reasignación de recursos entre tareas para aumentar el ritmo de desarrollo.  
+
+**📅 Próxima Reunión Diaria:** 12/11/2025, 17:30 PM, Duración 120 minutos  
+
+---
+
+## ACTA OCTAVA REUNIÓN DIARIA SCRUM
+**Fecha:** 05/11/2025  
+**Hora de Inicio:** 17:30 PM  
+**Duración:** 120 minutos  
+
+*(Contenido similar al acta séptima, con énfasis en seguimiento de Sprint 1 y tareas en desarrollo.)*  
+
+---
+
+## ACTA NOVENA REUNIÓN DIARIA SCRUM
+**Fecha:** 12/11/2025  
+**Hora de Inicio:** 17:30 PM  
+**Duración:** 120 minutos  
+
+### 👥 Asistentes
+- Fernando Parra Salomón (Scrum Master)  
+- Carlos Crespo Clemente (Product Owner)  
+- Pablo Calderón Gómez (DevOps/QA)  
+- Samuel Vivas Jiménez (Tech Lead)  
+
+### 🚀 Actualizaciones y Discusión
+- **Cierre y Finalización del Sprint 1:** Todas las tareas asignadas completadas y movidas a estado 'Finalizado'.  
+- **Retrasos Generalizados en Tareas:** Debido a complejidad de integración y ajustes de herramientas.  
+- **Inicio del Sprint 2:** Enfocado en gestión de precios y creación de listas de reproducción.  
+- **Tareas Actuales del Sprint 2 (En Desarrollo):**
+  - RF-2.1 Visualización y Modificación de perfil de Artista  
+  - RF-2.2 Visualización y Modificación de perfil de Oyente  
+  - RF-2.3 Eliminación de perfil de artista / oyente  
+  - RF-6.2 Creación de listas de reproducción  
+- **Ajustes Estratégicos y Recursos:** Reasignación de recursos para mantener ritmo de desarrollo.  
+
+**📅 Próxima Reunión Diaria:** 19/11/2025, 17:30 PM, Duración 120 minutos  
+
+---
+
+## ACTA DÉCIMA REUNIÓN DIARIA SCRUM
+**Fecha:** 19/11/2025  
+**Hora de Inicio:** 17:30 PM  
+**Duración:** 120 minutos  
+
+### 👥 Asistentes
+- Fernando Parra Salomón (Scrum Master)  
+- Carlos Crespo Clemente (Product Owner)  
+- Pablo Calderón Gómez (DevOps/QA)  
+- Samuel Vivas Jiménez (Tech Lead)  
+
+### 🚀 Actualizaciones y Discusión
+- **Cierre Exitoso del Sprint 2:** Todas las tareas completadas, probadas y movidas a 'Finalizado'.  
+- **Balance de Retrasos y Ajustes:** Recalibración de estimaciones y movilización de recursos permitió cerrar Sprint 2 dentro de plazos ajustados.  
+- **Inicio del Sprint 3:** Centrado en funcionalidades de administración y gestión de contenido avanzado.  
+- **Tareas Actuales del Sprint 3 (En Desarrollo):**
+  - RF-4.1 Establecer precio de canciones y álbumes  
+  - RF-4.2 Modificar precio de canciones y álbumes  
+  - RF-4.3 Visualización de precios para oyentes  
+  - RF-5.1 Compra de canciones sueltas  
+  - RF-5.2 Compra de álbumes completos  
+- **Próximos Pasos:** Mantener disciplina en seguimiento diario y aplicar estimaciones de tiempo realistas.  
+
+**📅 Próxima Reunión Diaria:** 26/11/2025, 17:30 PM, Duración 120 minutos
