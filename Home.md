@@ -80,6 +80,17 @@ De esta forma, el proceso en **Scrum** sigue un ciclo repetitivo: *planificació
 # Definición de la idea o producto a desarrollar
 
 El producto consiste en una **plataforma digital de música** que permite a los artistas independientes publicar, gestionar y vender su contenido musical, y a los oyentes descubrir, reproducir y adquirir canciones o álbumes de forma sencilla y segura. La plataforma integrará funciones de *streaming*, gestión de precios, venta directa, promoción en redes sociales y retroalimentación de usuarios, además de ofrecer estadísticas de rendimiento que ayuden a los artistas a tomar decisiones informadas sobre su carrera. Su público objetivo son los artistas emergentes que buscan monetizar su música y los oyentes digitales que desean disfrutar de una experiencia de escucha flexible y de calidad. La propuesta de valor se basa en ofrecer una solución *todo-en-uno* que combine distribución, promoción, monetización y análisis en un entorno confiable, fluido y participativo. Para ello, el proyecto incluirá funcionalidades de registro, creación de perfiles de usuario y artista, subida y gestión de contenido, panel de control con estadísticas e ingresos, integración con redes sociales, sistemas de retroalimentación y un completo servicio de soporte mediante chat, tickets y base de conocimiento.
+# Definition of Ready (DoR)
+
+El objetivo de la **Definition of Ready (DoR)** es garantizar que cualquier historia de usuario o ítem del backlog esté completamente preparado para ser seleccionado y desarrollado en un Sprint.
+
+## Criterios que lo garantizan
+
+1. **Historia de usuario clara**: La historia de usuario está claramente redactada y comprensible para todo el equipo.  
+2. **Criterios de aceptación definidos**: Los criterios de aceptación están definidos, claros y verificables.  
+3. **Estimación realizada**: La historia ha sido estimada según la técnica de estimación del equipo.  
+4. **Viabilidad técnica**: La historia es técnicamente viable y se puede implementar sin bloqueos significativos.  
+5. **Dependencias identificadas y resueltas**: Todas las dependencias externas (tecnológicas, de diseño o de negocio) están identificadas y, en la medida de lo posible, resueltas.
 
 # Definición de los requisitos
 
