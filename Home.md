@@ -947,92 +947,121 @@ A continuación se muestra el Diagrama de flujo acumulado, generado por Jira, el
 
 <img src="https://github.com/user-attachments/assets/92d2f1e9-b89b-4cba-8229-f822b9d25f33" alt="Diagrama de flujo acumulado" width="700"/>
 
-# Documentación de Sprints – Proyecto RESOUND
+# Documentación del Sprint 1
 
-## Sprint 1 — Registro, Contenido y Comercio (29/10/25 – 5/11/25)
-**Duración:** 1 semana  
-**Capacidad del equipo:** 35 horas  
-**Meta principal:** Habilitar funciones básicas para que oyentes y artistas puedan registrarse, iniciar sesión y comenzar a interactuar con contenido musical inicial.
+El Sprint 1 del proyecto **RESOUND**, con una duración de una semana y una capacidad de equipo de 35 horas, se centró en sentar las bases funcionales del sistema. La meta principal fue habilitar las funciones básicas que permitan a oyentes y artistas registrarse, iniciar sesión y comenzar a interactuar con contenido musical inicial.
 
-### 1. Sprint Grooming
-- Sesión para refinar y ajustar los requisitos, incluyendo tareas de gestión MGT SPR 1.  
-- Actualización de nombres de Historias de Usuario:
-  - RF-2.1 → Visualización y Modificación de perfil de Artista  
-  - RF-2.2 → Visualización y Modificación de perfil de Oyente
+## 1. Sprint Grooming
+Durante todo el proyecto se realizó una sesión de Grooming para refinar y ajustar los requisitos, incluyendo las tareas de gestión `MGT SPR 1`.  
 
-### 2. Sprint Planning
-- Se seleccionaron HU cuya estimación total coincidió con la capacidad del equipo (35h).  
-- Funcionalidades incluidas:
-  - RF-1.x: Autenticación  
-  - RF-3.x: Subida de contenido musical  
-  - RF-4.2 y RF-4.3: Gestión de precios  
-  - RF-5.x: Transacciones iniciales  
-- Desglose en subtareas asociadas a IDs de Jira, asegurando trazabilidad completa en Git.
+Adicionalmente, se actualizaron los nombres de las Historias de Usuario del siguiente sprint para reflejar el alcance completo:
 
-### 3. Sprint Retrospective
-**Problemas detectados:**
-- Estimación optimista y sobrecarga de tareas generales.  
-- Retrasos iniciales por setup de entorno y bloqueos por dependencias.
+- **RF-2.1**: renombrada a **Visualización y Modificación de perfil de Artista**.
+- **RF-2.2**: renombrada a **Visualización y Modificación de perfil de Oyente**.  
+  Esta modificación se realizó para incluir explícitamente la funcionalidad de visualización y modificación de perfil desde la perspectiva del oyente, que no se había considerado inicialmente.
 
-**Acciones de mejora:**
-- Ajustar estimaciones de tiempo más realistas.  
-- Reasignar recursos del equipo entre tareas.
+## 2. Sprint Planning
+Se seleccionaron un conjunto de Historias de Usuario cuya estimación total coincidió con la capacidad del equipo (35 horas), incluyendo las funcionalidades de:
 
-### 4. Sprint Review
-- Formalizado el 12/11/25.  
-- Historias de Usuario FINALIZADAS:
-  - RF-1.1, RF-1.2, RF-1.3: Registro de oyente, artista e inicio de sesión.  
-  - RF-3.1, RF-3.2: Subida de canciones sueltas y álbumes.  
+- Autenticación (RF-1.x)  
+- Subida (RF-3.x)  
+- Gestión de precios (RF-4.2 y RF-4.3)  
+- Transacciones iniciales (RF-5.x)  
 
----
+El **Sprint Backlog** se descompuso en subtareas detalladas, siendo estas el nivel más bajo de trabajo. Cada subtarea se asoció a un ID de Issue de Jira (ej. `GC04GPS25-141`) y representa un único commit en Git, asegurando la trazabilidad completa del desarrollo.
 
-## Sprint 2 — Compra, Listas de Reproducción, Gestión de Perfiles y Soporte (5/11/25 – 12/11/25)
-**Meta del sprint:** Completar gestión de perfiles, transacciones/ precios pendientes del S1 y empezar funcionalidades de reproducción/listas.
+## 3. Sprint Retrospective (Análisis de Fallos)
+La evaluación del sprint, según las **Actas Séptima y Octava** de las reuniones diarias, confirmó que el Sprint 1 **no se completó satisfactoriamente** dentro del plazo original (29 de octubre – 5 de noviembre).  
 
-### 1. Sprint Grooming
-- Fecha: 5/11/25, duración 1 hora.  
-- Cambios realizados:
-  - Eliminación de RF-4.1 (precio de canciones y álbumes) del backlog.  
-  - Ampliación y renombramiento de RF-2.x para incluir visualización y modificación de perfil de Oyente.  
-  - Movimiento de tareas entre sprints debido a retrasos.
+### Problemas detectados:
+1. **Estimación Optimista**: La planificación inicial fue demasiado optimista, llevando a la sobrecarga del equipo con tareas demasiado generales y dispersas.  
+2. **Retrasos Iniciales**: El proceso de setup del entorno de desarrollo y la configuración de herramientas consumió más tiempo del estimado, sumado a bloqueos por dependencias.  
 
-### 2. Sprint Planning 2
-- Meta: Completar gestión de perfiles, precios pendientes y comenzar funcionalidades de reproducción/listas.  
-- Tareas seleccionadas:
-  - RF-4.2 y RF-4.3: Modificación y Visualización de Precios  
-  - RF-5.1 y RF-5.2: Compra de canciones y álbumes  
-  - RF-2.1 y RF-2.2: Visualización y Modificación de Perfil
+### Acciones de mejora inmediata:
+- Modificar la estimación del tiempo de desarrollo de todos los sprints y tareas para aplicar una previsión más realista.  
+- Mover y reasignar recursos del equipo entre diferentes tareas para aumentar el ritmo de desarrollo.
 
-### 3. Sprint Retrospective
-**Problemas identificados:**
-- Continuación de retrasos por integración de microservicios y ajustes de herramientas.
+## 4. Sprint Review
+El **Sprint Review** se formalizó el 12 de noviembre de 2025, confirmando el cierre oficial y finalización exitosa del Sprint 1, aunque con ejecución extendida.  
 
-**Acciones de mejora:**
-- Reasignación de personal entre tareas críticas.  
-- Ajuste de estimaciones de tiempo más realistas.  
-- Movilización de tareas al Sprint 3.
+### Historias de Usuario finalizadas:
+- **RF-1.1, RF-1.2, RF-1.3**: Registro de oyente, artista e inicio de sesión.  
+- **RF-3.1, RF-3.2**: Subida de canciones sueltas y álbumes.  
 
-### 4. Sprint Review
-- Fecha de cierre formal: 22/11/25.  
-- Resultados:
-  - RF-4.x / RF-5.x: Cerradas entre 3 y 4/11
-  - RF-2.1 / RF-2.2: Completadas 10/11 
-- Conclusión: Se completó el núcleo de la funcionalidad de gestión de usuarios y validación del modelo de negocio.
+A pesar de los retrasos iniciales, el equipo completó satisfactoriamente las tareas asignadas.
 
 ---
 
-## Sprint 3 — Redes Sociales, Retroalimentación, Panel y Reproducción (12/11/25 – 28/11/25)
-**Meta del Sprint:** Completar funcionalidades de reproducción avanzada (aleatorio/repetición) e interacción del oyente (valoraciones y comentarios).
+# Documentación del Sprint 2
 
-### 1. Capacidad y Duración
-- Duración Planificada: 22/11 – 28/11  
-- Capacidad del Equipo: Ajustada según retrospectivos previos  
-- ID de Gestión de Planning: GC04GPS25-120 MGT SPR 3
+## 1. Sprint Grooming
+El Sprint Grooming se llevó a cabo el **5 de noviembre** y tomó 1 hora. Su propósito fue estabilizar el Backlog y formalizar los cambios en los requisitos:
 
-### 2. Sprint Backlog 3
-- Compuesto por tareas de cierre de Épicas 5, 6, 7, 8, 9 y 10, incluyendo tareas movidas del Sprint 2.
+- **Eliminación Formal de RF-4.1**: Se detectó que la Historia de Usuario RF-4.1 (Establecer precio de canciones y álbumes) era innecesaria como tarea independiente y fue eliminada del Backlog. Su implementación se realizaría naturalmente durante RF-3.1 y RF-3.2.  
 
-### 3. Tareas de Gestión No Realizadas
-- Algunas tareas permanecen en estado **EN CURSO** o con fechas de cierre extendidas, por lo que no se documentarán ni completarán dentro del plazo original.
+- **Ampliación y Renombre del Alcance (RF-2.x)**: Se oficializó el renombramiento y ampliación de las HU de gestión de perfil para incluir explícitamente la visualización y modificación de perfil de Oyente (RF-2.2), corrigiendo el alcance inicial.  
 
+- **Movimiento de tareas entre sprints**: Debido a los retrasos, varias historias de usuario planificadas para este sprint se movieron al Sprint 3.
+
+## 2. Sprint Planning 2
+La planificación se llevó a cabo el **5 de noviembre** y tomó 1 hora.
+
+- **Meta del Sprint**: Completar la gestión de perfiles de usuario (Artista y Oyente), resolver las transacciones/precios pendientes del S1 y comenzar con funcionalidades clave de la Epic 6 (Reproducción/Listas).  
+- **Foco del Trabajo**: Sprint centrado en tareas pendientes de las Épicas 4 y 5, y nuevas tareas de la Épica 2:
+
+  - **RF-4.2 y RF-4.3**: Modificación y visualización de precios  
+  - **RF-5.1 y RF-5.2**: Compra de canciones y álbumes  
+  - **RF-2.1 y RF-2.2**: Visualización y modificación de perfil
+
+## 3. Sprint Retrospective
+Formalizada el **12 de noviembre**, evaluando el periodo comprendido entre el 5 y el 12 de noviembre.
+
+### Problemas Identificados
+- Retrasos en la mayoría de las tareas individuales debido a la complejidad de integración de microservicios y ajuste de herramientas.  
+- Arrastre de problemas de estimación del Sprint 1.
+
+### Acciones de Mejora Aplicadas
+- Movilización de recursos, reasignando personal entre diferentes tareas para aumentar el ritmo de desarrollo.  
+- Mantener estimaciones de tiempo más realistas.  
+
+### Decisión de Movilización
+- Varias tareas se movieron al Sprint 3 debido a la complejidad no anticipada y tiempo consumido en tareas críticas (gestión de perfiles y transacciones).  
+- Tareas de reproducción avanzada (RF-6.1 y RF-6.3) y otras de Épicas posteriores se vieron afectadas.
+
+## 4. Sprint Review
+El Sprint 2, planeado para finalizar el 12 de noviembre, se completó formalmente el **22 de noviembre**.
+
+### Cierre y Estado Final
+- Finalización satisfactoria, cerrando la mayoría de las tareas de gestión de perfiles y transacciones.  
+
+### Resultados Clave (Imputación de Tiempo)
+- **RF-4.x / RF-5.x (Precios y Compras)**: Completadas entre 3 y 4 de noviembre, con imputación de 13 horas (4h+2h+3h+4h).  
+- **RF-2.1 / RF-2.2 (Gestión de Perfil)**: Completadas el 10 de noviembre, con imputación de 9 horas (5h+4h).  
+
+### Conclusión
+- El equipo demostró capacidad de adaptación superando retrasos iniciales.  
+- Aunque varias tareas se movieron al Sprint 3, se completó el núcleo de funcionalidad de gestión de usuarios y validación del modelo de negocio, permitiendo el avance al siguiente ciclo.
+
+---
+
+# Sprint Planning 3 (GC04GPS25-120)
+
+La planificación del Sprint 3 se lleva a cabo inmediatamente después del cierre tardío del Sprint 2.  
+
+## 1. Meta del Sprint 3
+- Completar funcionalidades restantes de **reproducción de contenido**, incluyendo reproducción avanzada (aleatorio/repetición).  
+- Habilitar funciones iniciales de interacción del oyente (valoraciones y comentarios).  
+- Consolidar funcionalidades centrales de la plataforma.
+
+## 2. Capacidad y Duración
+- **Duración Planificada**: 22 de noviembre – 28 de noviembre (aunque el tablero muestra inicio el 12 de noviembre).  
+- **Capacidad del Equipo**: Se utiliza la capacidad ajustada y realista determinada en retrospectivos anteriores.  
+- **ID de Gestión de Planning**: `GC04GPS25-120 MGT SPR 3. Sprint Planning`.
+
+## 3. Sprint Backlog 3
+- Compuesto por tareas para cerrar las Épicas 5, 6, 7, 8, 9 y 10.  
+- Incluye tareas movidas del Sprint 2 por falta de tiempo.
+
+## 4. Tareas de Gestión No Realizadas
+- Debido a que el Sprint 3 no ha podido completarse dentro del plazo planificado (muchas tareas en estado **EN CURSO** o con fechas de cierre lejanas al 28 de noviembre), algunas tareas de gestión no se realizarán ni se documentarán.
 
