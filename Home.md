@@ -612,6 +612,65 @@ Los requisitos no funcionales se debe identificar los atributos de calidad desea
   - Establecer un flujo de revisión de código antes de cada merge.
   - Documentar la arquitectura y convenciones de desarrollo para el equipo.
 
+# Distribución de Requisitos a lo Largo del Proyecto y Sprints
+
+## Sprint 1 — Registro, Contenido y Comercio (29/10/25 – 5/11/25)
+Este sprint se centra en la base del sistema y las funcionalidades esenciales para que artistas y oyentes puedan empezar a usar la plataforma.
+
+**Requisitos cubiertos:**  
+- RF1: Registro y autenticación de usuarios  
+- RF3: Subida de contenido musical  
+- RF4: Gestión de precios  
+- RF5: Venta directa de música (inicio)
+
+**Objetivo del sprint:**  
+Establecer la base del producto: usuarios funcionando, artistas subiendo música y primeros elementos de monetización.
+
+---
+
+## Sprint 2 — Compra, Listas de Reproducción, Gestión de Perfiles y Soporte (5/11/25 – 12/11/25)
+Este sprint amplía y completa las funcionalidades que permiten al usuario gestionar su experiencia dentro de la plataforma.
+
+**Requisitos cubiertos:**  
+- RF5: Compra de música  
+- RF6: Streaming y listas de reproducción  
+- RF2: Gestión de perfiles de artista  
+- RF9: Panel del artista (estadísticas)  
+- RF10: Sistema de soporte y contacto
+
+**Objetivo del sprint:**  
+Dar soporte completo a la interacción del usuario con el contenido y habilitar funciones clave del artista.
+
+---
+
+## Sprint 3 — Redes Sociales, Retroalimentación, Panel y Reproducción (12/11/25 – 21/11/25)
+Este sprint cierra las funcionalidades del sistema incorporando interacción, retroalimentación y opciones avanzadas de reproducción.
+
+**Requisitos cubiertos:**  
+- RF7: Integración con herramientas de marketing  
+- RF8: Retroalimentación del usuario  
+- RF9: Gestión de contenido desde el panel del artista  
+- RF6: Reproducción de canciones, modo aleatorio y repetición
+
+**Objetivo del sprint:**  
+Completar la plataforma con funciones sociales, métricas avanzadas y mejorar la experiencia de escucha.
+
+---
+
+## Diagrama de Flujo del Proceso
+El flujo sigue este ciclo:
+
+1. **Product Backlog:** El PO prioriza las historias de usuario.  
+2. **Sprint Planning:** El equipo selecciona tareas del backlog para el Sprint de 1 semana.  
+3. **Sprint (1 semana):**  
+   - El equipo desarrolla las tareas.  
+   - Reunión de sincronización (cada 3 días) para revisar avances y bloqueos.  
+4. **Sprint Review:** Al final de la semana, se presenta el incremento funcional al PO/Cliente.  
+5. **Sprint Retrospective:** El equipo analiza qué mejorar para el próximo sprint.  
+6. **Incremento del Producto:** El software funcional se entrega.
+
+<img width="886" height="144" alt="image" src="https://github.com/user-attachments/assets/abe16da9-7976-417f-9ffa-5c3d3935617a" />
+
 # Tener en cuenta la granularidad de los requisitos
 
 La granularidad de los requisitos se refiere al nivel de detalle y descomposición con el que se especifican las funcionalidades y características del sistema. En nuestro proyecto, hemos aplicado distintos niveles de granularidad según la naturaleza de cada requisito:
