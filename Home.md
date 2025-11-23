@@ -1013,6 +1013,26 @@ Este proceso de desarrollo, respaldado por la integración de **Jira y Git con S
 - Garantizar la calidad del informe y el cumplimiento de los criterios de la rúbrica.  
 - Desarrollo modular y bien estructurado gracias a la división en microservicios y la metodología de ramas por HU.
 
+# Análisis de los Informes del Proyecto
+
+El análisis de los informes revela que el proyecto enfrentó un fuerte desajuste inicial en la planificación, aunque el flujo de trabajo posterior logró estabilizarse.
+
+## 1. Fracaso en la Planificación Inicial
+- El **Burndown del Sprint 1** muestra que la planificación fue irreal.  
+- La línea de trabajo completado se estancó y el **alcance se expandió drásticamente** (de 38 a más de 60 horas).  
+- Esto resultó en un **retraso significativo** en la entrega del sprint.
+
+## 2. Estabilización del Flujo
+- El **Diagrama de Flujo Acumulado** confirma que el equipo logró **estabilizar la tasa de finalización del trabajo** tras el 5 de noviembre.  
+- A partir de ese momento, las entregas comenzaron a ajustarse a un ritmo más predecible.
+
+## 3. Riesgo Actual del Backlog
+- A pesar de la estabilización, el retraso acumulado ha provocado que numerosas funcionalidades clave de **reproducción y valoración** (RF-6.x, RF-8.x) se encuentren en estado **EN CURSO** en el Sprint 3.  
+- Esto indica que el proyecto **está fuera de su calendario original** y requiere atención para cumplir los plazos futuros.
+
+<img width="2478" height="1028" alt="image" src="https://github.com/user-attachments/assets/3d5f53bc-53a8-4606-be97-99a2d8d6092d" />
+<img width="2478" height="1152" alt="image" src="https://github.com/user-attachments/assets/6eecf6d6-e4c2-4ce6-a57f-c9d6452b0e47" />
+<img width="2402" height="860" alt="image" src="https://github.com/user-attachments/assets/9800b912-16f2-464b-a099-677ec9619482" />
 
 
 # Documentación del Sprint 1
