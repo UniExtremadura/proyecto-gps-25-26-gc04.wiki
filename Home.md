@@ -106,198 +106,359 @@ El objetivo de la **Definition of Done (DoD)** es asegurar que cualquier histori
 
 # Definición de los requisitos
 
-## Requisitos funcionales
-Los requisitos funcionales describen las funcionalidades que debe ofrecer el sistema **Resound** para cumplir con los objetivos del proyecto y las necesidades de los usuarios.
-
-### ÉPICOS
-
-### RF1: Registro y autenticación de usuarios (artistas y oyentes)
-- **Registro de oyente**
-  - *Historia de usuario:* Como oyente, quiero crear una cuenta con mi email para poder acceder a la plataforma.
-  - *Subtareas / Criterios:*
-    - Ingresar nombre, email y contraseña.
-    - Verificar la contraseña y usuario correctamente.
-
-- **Registro de artista**
-  - *Historia de usuario:* Como artista, quiero crear una cuenta con mis datos para poder subir música.
-  - *Subtareas / Criterios:*
-    - Ingresar nombre artístico, email y contraseña.
-    - Verificar la contraseña y usuario correctamente.
-
-- **Inicio de sesión**
-  - *Historia de usuario:* Como usuario registrado (oyente o artista), quiero iniciar sesión para acceder a mi perfil.
-  - *Subtareas / Criterios:*
-    - Ingresar email y contraseña.
-    - Validar credenciales contra la base de datos.
+## Requerimientos Funcionales (RF)
 
 ---
 
-### RF2: Gestión de perfiles de artista
-- **Edición de perfil de artista**
-  - *Historia de usuario:* Como artista, quiero editar mi perfil para mantener mi información actualizada.
-  - *Subtareas / Criterios:*
-    - Modificar nombre artístico o imagen.
-    - Validar campos obligatorios.
-    - Guardar cambios en la base de datos.
+## RF1: Registro y autenticación de usuarios (artistas y oyentes)
 
-- **Visualización de perfil de artista**
-  - *Historia de usuario:* Como oyente, quiero visualizar el perfil de un artista para conocer su información y música.
-  - *Subtareas / Criterios:*
-    - Mostrar nombre artístico e imagen.
-    - Listar canciones publicadas del artista.
+### Registro de oyente
+**Historia de usuario:**  
+Como oyente, quiero crear una cuenta con mi email para poder acceder a la plataforma.
 
-- **Eliminación de perfil de artista**
-  - *Historia de usuario:* Como artista, quiero poder eliminar mi perfil si ya no deseo usar la plataforma.
-  - *Subtareas / Criterios:*
-    - Confirmar la acción antes de eliminar.
-    - Eliminar todos los datos asociados al perfil.
+**Subtareas / Criterios técnicos:**  
+- Ingresar nombre, email y contraseña.  
+- Verificar la contraseña y usuario correctamente.
 
----
+**Criterios de aceptación (cliente):**  
+- El formulario de registro acepta nombre, email y contraseña y muestra errores claros si faltan campos.  
+- No se permite registro con email ya existente; se muestra mensaje claro.  
+- La contraseña debe cumplir la política definida (mínimo 8 caracteres, incluir letra y número) y se valida antes de enviar.  
+- Tras registro exitoso, el usuario recibe confirmación visual y (si aplica) correo de verificación.  
+- El usuario puede iniciar sesión inmediatamente si se ha confirmado el email (según política).
 
-### RF3: Subida de contenido musical (álbumes, canciones sueltas, demos)
-- **Subida de canciones sueltas**
-  - *Historia de usuario:* Como artista, quiero subir canciones individuales para que los oyentes puedan escucharlas en la plataforma.
-  - *Subtareas / Criterios:*
-    - Seleccionar archivo de audio en formato válido (mp3).
-    - Ingresar título de la canción y género.
-    - Subir portada opcional.
-    - Validar tamaño máximo permitido del archivo.
-    - Guardar la canción en el perfil del artista.
+### Registro de artista
+**Historia de usuario:**  
+Como artista, quiero crear una cuenta con mis datos para poder subir música.
 
-- **Subida de álbumes**
-  - *Historia de usuario:* Como artista, quiero subir un álbum completo para que los oyentes puedan escuchar todas las canciones agrupadas.
-  - *Subtareas / Criterios:*
-    - Ingresar título del álbum y año de publicación.
-    - Subir portada del álbum.
-    - Subir múltiples canciones asociadas al álbum.
-    - Guardar el álbum en el perfil del artista.
+**Subtareas / Criterios técnicos:**  
+- Ingresar nombre artístico, email y contraseña.  
+- Verificar la contraseña y usuario correctamente.
 
----
+**Criterios de aceptación (cliente):**  
+- El formulario permite registrar nombre artístico, email y contraseña; muestra mensajes de error claros por campos inválidos o email duplicado.  
+- Restricciones de formato aplicadas.  
+- El artista puede acceder a la sección de subida de música tras iniciar sesión.
 
-### RF4: Gestión de precios
-- **Establecer precio de canciones y álbumes**
-  - *Historia de usuario:* Como artista, quiero definir el precio de mis canciones y álbumes para poder vender mi música en la plataforma.
-  - *Subtareas / Criterios:*
-    - Ingresar precio para cada canción o álbum.
-    - Guardar el precio en la base de datos asociada al contenido.
+### Inicio de sesión
+**Historia de usuario:**  
+Como usuario registrado (oyente o artista), quiero iniciar sesión para acceder a mi perfil.
 
-- **Modificar precios de canciones y álbumes**
-  - *Historia de usuario:* Como artista, quiero actualizar el precio de mi música para ajustar mis ventas según el mercado.
-  - *Subtareas / Criterios:*
-    - Seleccionar contenido existente.
-    - Cambiar el precio y guardar los cambios.
+**Subtareas / Criterios técnicos:**  
+- Ingresar email y contraseña.  
+- Validar credenciales contra la base de datos.
 
-- **Visualización de precios para oyentes**
-  - *Historia de usuario:* Como oyente, quiero ver el precio de canciones y álbumes antes de comprarlos para decidir si los adquiero.
-  - *Subtareas / Criterios:*
-    - Mostrar precio junto al contenido.
+**Criterios de aceptación (cliente):**  
+- Un usuario con credenciales correctas accede a su dashboard y ve su nombre.
 
 ---
 
-### RF5: Venta directa de música
-- **Compra de canciones sueltas**
-  - *Historia de usuario:* Como oyente, quiero comprar canciones individuales para poder escucharlas de manera permanente.
-  - *Subtareas / Criterios:*
-    - Seleccionar la canción deseada.
-    - Realizar el pago mediante método disponible.
-    - Confirmar la compra y agregar la canción a la biblioteca del usuario.
+## RF2: Gestión de perfiles de artista
 
-- **Compra de álbumes completos**
-  - *Historia de usuario:* Como oyente, quiero comprar un álbum completo para obtener todas las canciones de un artista en un solo pago.
-  - *Subtareas / Criterios:*
-    - Seleccionar el álbum.
-    - Ver el precio total y desglose de canciones si aplica.
-    - Realizar el pago y recibir confirmación.
-    - Agregar automáticamente todas las canciones del álbum a la biblioteca del usuario.
+### Edición de perfil de artista
+**Historia de usuario:**  
+Como artista, quiero editar mi perfil para mantener mi información actualizada.
 
-- **Recepción de comprobante de compra**
-  - *Historia de usuario:* Como oyente, quiero recibir un comprobante de compra para tener constancia de mi transacción.
-  - *Subtareas / Criterios:*
-    - Mostrar confirmación de compra en la interfaz.
+**Subtareas / Criterios técnicos:**  
+- Modificar nombre artístico o imagen.  
+- Validar campos obligatorios.  
+- Guardar cambios en la base de datos.
 
----
+**Criterios de aceptación (cliente):**  
+- El artista puede modificar y guardar nombre artístico e imagen; cambios se reflejan inmediatamente en su perfil público.  
+- Validaciones activas: campos obligatorios y formatos.
 
-### RF6: Streaming de música
-- **Reproducción de canciones**
-  - *Historia de usuario:* Como oyente, quiero reproducir canciones en línea para poder escucharlas sin descargarlas.
-  - *Subtareas / Criterios:*
-    - Seleccionar canción desde catálogo o perfil de artista.
-    - Iniciar reproducción en streaming sin interrupciones.
-    - Mostrar controles de reproducción (play, pausa, siguiente, anterior).
-    - Mostrar información de la canción en reproducción (título, artista, portada).
+### Visualización de perfil de artista
+**Historia de usuario:**  
+Como oyente, quiero visualizar el perfil de un artista para conocer su información y música.
 
-- **Creación de listas de reproducción**
-  - *Historia de usuario:* Como oyente, quiero crear listas personalizadas para organizar mi música.
-  - *Subtareas / Criterios:*
-    - Crear nueva lista con nombre personalizado.
-    - Añadir o eliminar canciones de la lista.
-    - Reproducir lista completa en orden o aleatorio.
-    - Guardar listas en la cuenta del usuario.
+**Subtareas / Criterios técnicos:**  
+- Mostrar nombre artístico e imagen.  
+- Listar canciones publicadas del artista.
 
-- **Modo aleatorio y repetición**
-  - *Historia de usuario:* Como oyente, quiero reproducir canciones en modo aleatorio o en repetición para personalizar mi experiencia de escucha.
-  - *Subtareas / Criterios:*
-    - Activar/desactivar modo aleatorio.
-    - Activar/desactivar repetición de una canción o lista.
-    - Mantener configuración al cambiar de lista o sesión.
+**Criterios de aceptación (cliente):**  
+- Perfil público muestra nombre, imagen, biografía (si existe) y catálogo de canciones/álbums.  
+- Cada canción/álbum enlaza a su reproductor o página de detalle y muestra precio si aplica.
+
+### Eliminación de perfil de artista
+**Historia de usuario:**  
+Como artista, quiero poder eliminar mi perfil si ya no deseo usar la plataforma.
+
+**Subtareas / Criterios técnicos:**  
+- Confirmar la acción antes de eliminar.  
+- Eliminar todos los datos asociados al perfil.
+
+**Criterios de aceptación (cliente):**  
+- El artista debe confirmar la eliminación mediante diálogo de confirmación (y, si procede, re-ingresar contraseña).  
+- Tras confirmación, todos los datos personales y contenidos (según política de retención) se eliminan.
 
 ---
 
-### RF7: Integración con herramientas de marketing
-- **Compartir contenido en redes sociales**
-  - *Historia de usuario:* Como artista, quiero compartir mis canciones y álbumes directamente en redes sociales para promocionar mi música.
-  - *Subtareas / Criterios:*
-    - Botón de compartir en plataformas como Instagram, X, Facebook, etc.
-    - Posibilidad de compartir desde el perfil o desde el reproductor.
+## RF3: Subida de contenido musical (álbumes, canciones sueltas, demos)
+
+### Subida de canciones sueltas
+**Historia de usuario:**  
+Como artista, quiero subir canciones individuales para que los oyentes puedan escucharlas en la plataforma.
+
+**Subtareas / Criterios técnicos:**  
+- Seleccionar archivo de audio en formato válido (mp3).  
+- Ingresar título de la canción y género.  
+- Subir portada opcional.  
+- Validar tamaño máximo permitido del archivo.  
+- Guardar la canción en el perfil del artista.
+
+**Criterios de aceptación (cliente):**  
+- El sistema acepta mp3 y rechaza formatos no permitidos.  
+- La canción aparece en el catálogo del artista tras subida y está disponible para streaming y/o venta según configuración.  
+- Metadatos (título, género, portada) se muestran correctamente en el reproductor y en el perfil.
+
+### Subida de álbumes
+**Historia de usuario:**  
+Como artista, quiero subir un álbum completo para que los oyentes puedan escuchar todas las canciones agrupadas.
+
+**Subtareas / Criterios técnicos:**  
+- Ingresar título del álbum y año de publicación.  
+- Subir portada del álbum.  
+- Subir múltiples canciones asociadas al álbum.  
+- Guardar el álbum en el perfil del artista.
+
+**Criterios de aceptación (cliente):**  
+- El álbum aparece como entidad con portada, título, año y lista de pistas.  
+- Todas las pistas asociadas quedan vinculadas al álbum y se pueden reproducir/comprar individualmente.
 
 ---
 
-### RF8: Sistema de retroalimentación del usuario (comentarios, valoraciones)
-- **Comentarios en canciones y álbumes**
-  - *Historia de usuario:* Como oyente, quiero dejar comentarios en las canciones y álbumes que escucho para compartir mi opinión.
-  - *Subtareas / Criterios:*
-    - Campo de texto para añadir comentario.
-    - Validar longitud y lenguaje del comentario.
-    - Mostrar comentarios con nombre del usuario y fecha.
+## RF4: Gestión de precios
 
-- **Valoraciones con estrellas o puntuación**
-  - *Historia de usuario:* Como oyente, quiero calificar el contenido musical para expresar mi nivel de satisfacción.
-  - *Subtareas / Criterios:*
-    - Selección de puntuación (por ejemplo, de 1 a 5 estrellas).
-    - Permitir una sola valoración por usuario.
-    - Mostrar promedio de puntuaciones y número total de valoraciones.
+### Establecer precio de canciones y álbumes
+**Historia de usuario:**  
+Como artista, quiero definir el precio de mis canciones y álbumes para poder vender mi música en la plataforma.
+
+**Subtareas / Criterios técnicos:**  
+- Ingresar precio para cada canción o álbum.  
+- Guardar el precio en la base de datos asociada al contenido.
+
+**Criterios de aceptación (cliente):**  
+- El precio se muestra correctamente en las páginas.  
+- El sistema valida formato de precio (moneda, decimales).
+
+### Modificar precios de canciones y álbumes
+**Historia de usuario:**  
+Como artista, quiero actualizar el precio de mi música para ajustar mis ventas según el mercado.
+
+**Subtareas / Criterios técnicos:**  
+- Seleccionar contenido existente.  
+- Cambiar el precio y guardar los cambios.
+
+**Criterios de aceptación (cliente):**  
+- El artista puede actualizar precio.  
+- Las compras ya completadas no se afectan retroactivamente.
+
+### Visualización de precios para oyentes
+**Historia de usuario:**  
+Como oyente, quiero ver el precio de canciones y álbumes antes de comprarlos para decidir si los adquiero.
+
+**Subtareas / Criterios técnicos:**  
+- Mostrar precio junto al contenido.
+
+**Criterios de aceptación (cliente):**  
+- Precio visible en listado, página de detalle y en el reproductor si aplica.
 
 ---
 
-### RF9: Panel de control del artista con estadísticas de rendimiento
-- **Estadísticas de reproducción**
-  - *Historia de usuario:* Como artista, quiero ver cuántas veces se ha reproducido mi contenido para conocer su alcance.
-  - *Subtareas / Criterios:*
-    - Mostrar número total de reproducciones por canción/álbum.
-    - Mostrar estadísticas por día, semana, mes y año.
+## RF5: Venta directa de música
 
-- **Ingresos generados**
-  - *Historia de usuario:* Como artista, quiero consultar los ingresos obtenidos por ventas de mi música para llevar el control financiero.
-  - *Subtareas / Criterios:*
-    - Mostrar ingresos por canción y álbum.
+### Compra de canciones sueltas
+**Historia de usuario:**  
+Como oyente, quiero comprar canciones individuales para poder escucharlas de manera permanente.
 
-- **Gestión de contenido desde el panel**
-  - *Historia de usuario:* Como artista, quiero acceder a herramientas para editar, subir o eliminar contenido desde mi panel.
-  - *Subtareas / Criterios:*
-    - Accesos rápidos a subir nueva música o modificar perfiles.
+**Subtareas / Criterios técnicos:**  
+- Seleccionar la canción deseada.  
+- Realizar el pago mediante método disponible.  
+- Confirmar la compra y agregar la canción a la biblioteca del usuario.
+
+**Criterios de aceptación (cliente):**  
+- Checkout procesa pago y muestra confirmación de compra.  
+- Tras compra, la canción aparece en la biblioteca del usuario y es descargable/streamable según la política.
+
+### Compra de álbumes completos
+**Historia de usuario:**  
+Como oyente, quiero comprar un álbum completo para obtener todas las canciones de un artista en un solo pago.
+
+**Subtareas / Criterios técnicos:**  
+- Seleccionar el álbum.  
+- Ver el precio total y desglose de canciones si aplica.  
+- Realizar el pago y recibir confirmación.  
+- Agregar automáticamente todas las canciones del álbum a la biblioteca del usuario.
+
+**Criterios de aceptación (cliente):**  
+- Al pagar el álbum, todas las pistas asociadas se agregan correctamente a la biblioteca.  
+- Comprobante de compra entregado.
+
+### Recepción de comprobante de compra
+**Historia de usuario:**  
+Como oyente, quiero recibir un comprobante de compra para tener constancia de mi transacción.
+
+**Subtareas / Criterios técnicos:**  
+- Mostrar confirmación de compra en la interfaz.
+
+**Criterios de aceptación (cliente):**  
+- Tras compra el usuario ve una pantalla de confirmación y recibe un comprobante (en pantalla y/o por email).  
+- El comprobante es descargable en PDF (si se decide implementar).
 
 ---
 
-### RF10: Sistema de soporte y contacto
-- **Envío correos para soporte**
-  - *Historia de usuario:* Como usuario, quiero enviar correos a soporte detallando mis problemas para recibir asistencia estructurada.
-  - *Subtareas / Criterios:*
-    - Crear correo con título y descripción del problema.
+## RF6: Streaming de música
 
-- **FAQ**
-  - *Historia de usuario:* Como usuario, quiero consultar preguntas frecuentes y artículos de ayuda para resolver problemas comunes sin necesidad de contactar soporte.
-  - *Subtareas / Criterios:*
-    - Acceder a preguntas frecuentes.
+### Reproducción de canciones
+**Historia de usuario:**  
+Como oyente, quiero reproducir canciones en línea para poder escucharlas sin descargarlas.
+
+**Subtareas / Criterios técnicos:**  
+- Seleccionar canción desde catálogo o perfil de artista.  
+- Iniciar reproducción en streaming sin interrupciones.  
+- Mostrar controles de reproducción (play, pausa, siguiente, anterior).  
+- Mostrar información de la canción en reproducción (título, artista, portada).
+
+**Criterios de aceptación (cliente):**  
+- Controles funcionan y actualizan UI correctamente.  
+- Metadatos (título, artista, portada) se muestran mientras suena la canción.
+
+### Creación de listas de reproducción
+**Historia de usuario:**  
+Como oyente, quiero crear listas personalizadas para organizar mi música.
+
+**Subtareas / Criterios técnicos:**  
+- Crear nueva lista con nombre personalizado.  
+- Añadir o eliminar canciones de la lista.  
+- Reproducir lista completa en orden o aleatorio.  
+- Guardar listas en la cuenta del usuario.
+
+**Criterios de aceptación (cliente):**  
+- El usuario puede crear, renombrar y eliminar playlists; cambios persisten entre sesiones.  
+- Añadir/eliminar canciones actualiza la lista inmediatamente.
+
+### Modo aleatorio y repetición
+**Historia de usuario:**  
+Como oyente, quiero reproducir canciones en modo aleatorio o en repetición para personalizar mi experiencia de escucha.
+
+**Subtareas / Criterios técnicos:**  
+- Activar/desactivar modo aleatorio.  
+- Activar/desactivar repetición de una canción o lista.  
+- Mantener configuración al cambiar de lista o sesión.
+
+**Criterios de aceptación (cliente):**  
+- Los modos activados afectan la reproducción según lo esperado y la preferencia se guarda en la cuenta si el usuario lo desea.  
+- UI indica claramente el estado (aleatorio/repetir).
+
+---
+
+## RF7: Integración con herramientas de marketing
+
+### Compartir contenido en redes sociales
+**Historia de usuario:**  
+Como artista, quiero compartir mis canciones y álbumes directamente en redes sociales para promocionar mi música.
+
+**Subtareas / Criterios técnicos:**  
+- Botón de compartir en plataformas como Instagram, X, Facebook, etc.  
+- Posibilidad de compartir desde el perfil o desde el reproductor.
+
+**Criterios de aceptación (cliente):**  
+- El botón de compartir está disponible y funciona sin abrir ventanas emergentes bloqueadas por el navegador.
+
+---
+
+## RF8: Sistema de retroalimentación del usuario (comentarios, valoraciones)
+
+### Comentarios en canciones y álbumes
+**Historia de usuario:**  
+Como oyente, quiero dejar comentarios en las canciones y álbumes que escucho para compartir mi opinión.
+
+**Subtareas / Criterios técnicos:**  
+- Campo de texto para añadir comentario.  
+- Validar longitud y lenguaje del comentario.  
+- Mostrar comentarios con nombre del usuario y fecha.
+
+**Criterios de aceptación (cliente):**  
+- Usuarios registrados pueden publicar comentarios; comentarios cumplen límites de longitud y pasan filtro de lenguaje/abusos.  
+- Los comentarios se muestran con nombre visible (según política de privacidad) y se listan en orden cronológico.
+
+### Valoraciones con estrellas o puntuación
+**Historia de usuario:**  
+Como oyente, quiero calificar el contenido musical para expresar mi nivel de satisfacción.
+
+**Subtareas / Criterios técnicos:**  
+- Selección de puntuación (por ejemplo, de 1 a 5 estrellas).  
+- Permitir una sola valoración por usuario.  
+- Mostrar promedio de puntuaciones y número total de valoraciones.
+
+**Criterios de aceptación (cliente):**  
+- El usuario puede valorar una vez.  
+- La media y el número total se actualizan inmediatamente tras cada valoración.  
+- Visualización clara de la puntuación media y recuento en la página del contenido.
+
+---
+
+## RF9: Panel de control del artista con estadísticas de rendimiento
+
+### Estadísticas de reproducción
+**Historia de usuario:**  
+Como artista, quiero ver cuántas veces se ha reproducido mi contenido para conocer su alcance.
+
+**Subtareas / Criterios técnicos:**  
+- Mostrar número total de reproducciones por canción/álbum.  
+- Mostrar estadísticas por día, semana, mes y año.
+
+**Criterios de aceptación (cliente):**  
+- Panel muestra reproducciones totales y series temporales (día/semana/mes/año) y permite filtrar por rango.  
+- Datos son correctos y actualizados según la ventana de tiempo acordada.
+
+### Ingresos generados
+**Historia de usuario:**  
+Como artista, quiero consultar los ingresos obtenidos por ventas de mi música para llevar el control financiero.
+
+**Subtareas / Criterios técnicos:**  
+- Mostrar ingresos por canción y álbum.
+
+**Criterios de aceptación (cliente):**  
+- Los ingresos se muestran desglosados por producto y periodo; se indica claramente cualquier comisión o retención aplicada.  
+- Datos coinciden con los comprobantes de venta y se puede exportar el informe.
+
+### Gestión de contenido desde el panel
+**Historia de usuario:**  
+Como artista, quiero acceder a herramientas para editar, subir o eliminar contenido desde mi panel.
+
+**Subtareas / Criterios técnicos:**  
+- Accesos rápidos a subir nueva música o modificar perfiles.
+
+**Criterios de aceptación (cliente):**  
+- Desde el panel el artista puede acceder a las funciones de gestión (subida/edición/eliminación).
+
+---
+
+## RF10: Sistema de soporte y contacto
+
+### Envío correos para soporte
+**Historia de usuario:**  
+Como usuario, quiero enviar correos a soporte detallando mis problemas para recibir asistencia estructurada.
+
+**Subtareas / Criterios técnicos:**  
+- Crear correo con título y descripción del problema.
+
+**Criterios de aceptación (cliente):**  
+- Usuario puede enviar ticket/correo con título, descripción y (opcional) adjuntos.
+
+### FAQ
+**Historia de usuario:**  
+Como usuario, quiero consultar preguntas frecuentes y artículos de ayuda para resolver problemas comunes sin necesidad de contactar soporte.
+
+**Subtareas / Criterios técnicos:**  
+- Acceder a preguntas frecuentes.
+
+**Criterios de aceptación (cliente):**  
+- FAQ accesible desde la interfaz y es buscable; cada artículo tiene título, cuerpo.  
+- FAQ resuelve los casos comunes.
+
 
 
 ## Requisitos no funcionales
