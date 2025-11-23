@@ -728,200 +728,6 @@ Para estimar el esfuerzo necesario para desarrollar cada historia de usuario, el
 
 <img src="/mnt/data/b33ab293-0f94-4ee4-8bbd-636877f606ce.png" width="2253" height="1213" />
 
-
-
-
-# Reuniones
-
-## 📝 ACTA PRIMERA REUNIÓN DIARIA SCRUM - PROYECTO RESOUND
-
-**Fecha:** 02/10/2025  
-**Sprint:** 1  
-**Día del Sprint:** 4 de 7  
-
-### 👥 Asistentes
-- **Fernando Parra Salomón** (Scrum Master)  
-- **Carlos Crespo Clemente** (Product Owner)  
-- **Pablo Calderón Gómez** (DevOps/QA)  
-
----
-
-### 🚀 Actualizaciones
-
-Durante la presente reunión se ha verificado y dado por formalmente concluidas las siguientes fases críticas de planificación:
-
-#### 🔹 Análisis de Dependencias entre Requisitos
-Se ha finalizado el mapeo completo de las relaciones de precedencia e interdependencias entre todos los requisitos funcionales y no funcionales, estableciendo las secuencias de desarrollo óptimas.
-
-#### 🔹 Priorización del Product Backlog
-Se ha completado el proceso de jerarquización de todos los ítems del backlog, resultando en una lista priorizada y consensuada que guiará el desarrollo iterativo.
-
-#### 🔹 Estimación de Esfuerzo
-El equipo de desarrollo ha culminado la estimación detallada empleando el sistema de *story points*, proporcionando una base métrica sólida para la planificación de capacidades y la asignación de tareas en los sprints subsiguientes.
-
-### 📌 Compromisos para la Próxima Reunión
-
-Para la próxima reunión, el equipo se ha comprometido a avanzar en las siguientes actividades críticas de planificación:
-
-- Realizar el cálculo del esfuerzo requerido por el equipo para cada requisito y funcionalidad.  
-- Elaborar la estimación global del proyecto considerando alcance y recursos.  
-- Definir la planificación temporal del proyecto, adaptada al proceso de desarrollo Scrum con sprints de 1 semana.  
-- Calcular el coste total del proyecto basado en los costes horarios del equipo y las estimaciones de esfuerzo.  
-
----
-
-### 📅 Próxima Reunión Diaria
-
-**Fecha:** 04/10/2025  
-**Hora:** 10:00 AM  
-**Duración:** 15 minutos máximo  
-
----
-
-## 📝 ACTA SEGUNDA REUNIÓN DIARIA SCRUM - PROYECTO RESOUND
-
-**Fecha:** 04/10/2025  
-**Hora:** 17:30 AM  
-**Duración:** 120 minutos  
-
-### 👥 Asistentes
-- **Fernando Parra Salomón** (Scrum Master)  
-- **Carlos Crespo Clemente** (Product Owner)  
-- **Pablo Calderón Gómez** (DevOps/QA)  
-- **Samuel Vivas Jiménez** (Tech Lead)  
-
----
-
-### 🚀 Actualizaciones
-
-#### 🔹 Cálculo de Esfuerzo por Requisito
-Se ha finalizado el cálculo detallado del esfuerzo (en horas/hombre) para cada requisito y funcionalidad, utilizando como base los *story points* asignados.
-
-#### 🔹 Estimación Global del Proyecto
-Se ha elaborado una estimación global que considera el alcance total priorizado y la capacidad del equipo, estableciendo una previsión de sprints necesarios.
-
-#### 🔹 Cálculo del Coste Total
-Basándose en las estimaciones de esfuerzo y los costes horarios del equipo, se ha calculado el coste total proyectado del proyecto.
-
-### 📌 Compromisos para la Próxima Reunión
-
-Para la siguiente reunión se realizará la **migración del proyecto a Project Libre** y se llevará a cabo la **revisión de toda la documentación**.
-
----
-
-### 📅 Próxima Reunión Diaria
-
-**Fecha:** 08/10/2025  
-**Hora:** 17:30 AM  
-**Duración:** 120 minutos  
-
----
-
-## 📝 ACTA TERCERA REUNIÓN DIARIA SCRUM - PROYECTO RESOUND
-
-**Fecha:** 08/10/2025  
-**Hora de Inicio:** 17:30 AM  
-**Duración:** 120 minutos  
-
-### 👥 Asistentes
-- **Fernando Parra Salomón** (Scrum Master)  
-- **Carlos Crespo Clemente** (Product Owner)  
-- **Pablo Calderón Gómez** (DevOps/QA)  
-- **Samuel Vivas Jiménez** (Tech Lead)  
-
----
-
-### 🚀 Actualizaciones y Discusión
-
-#### 🔹 Migración a Project Libre
-Se ha finalizado la migración a *Project Libre*. El equipo verificó que la información de esfuerzos y dependencias se reflejara correctamente.
-
-#### 🔹 Revisión de Documentación
-Se confirmó que los documentos están completos, son consistentes entre sí y se almacenan en el repositorio designado.
-
----
-
-### 📅 Próxima Reunión Diaria
-
-**Fecha:** 15/10/2025  
-**Hora:** 17:30 AM  
-**Duración:** 120 minutos
-
-## 📝 ACTA CUARTA REUNIÓN DIARIA SCRUM - PROYECTO RESOUND
-
-**Fecha:** 15/10/2025  
-**Hora de Inicio:** 17:30 AM  
-**Duración:** 120 minutos  
-
-### 👥 Asistentes
-- **Fernando Parra Salomón** (Scrum Master)  
-- **Carlos Crespo Clemente** (Product Owner)  
-- **Pablo Calderón Gómez** (DevOps/QA)  
-- **Samuel Vivas Jiménez** (Tech Lead)  
-
----
-
-### 🚀 Actualizaciones y Discusión
-
-#### 🔹 Uso de Épicas
-Se han creado épicas en JIRA para agrupar tareas relacionadas y facilitar el seguimiento del avance por funcionalidades principales.
-
-#### 🔹 Subtareas
-Se ha establecido la creación de subtareas para detallar acciones específicas y dividir el trabajo entre varios miembros del equipo.
-
-#### 🔹 Sprints
-Se implementó la planificación en 3 Sprints de 1 semana cada uno y en ellos implementamos las tareas respectivas.
-
-#### 🔹 Tareas de Gestión
-Se incluyeron las tareas de gestión(Sprint Grooming,Planning,Review;Retrospective) en cada sprint.
-
-#### 🔹 Inclusión de descripciones de tareas
-Se ha incluido en la descripción de cada tarea su respectiva historia de usuario.
-
----
-
-### 📅 Próxima Reunión Diaria
-
-**Fecha:** 22/10/2025  
-**Hora:** 17:30 AM  
-**Duración:** 120 minutos
-
-## 📝 ACTA QUINTA REUNIÓN DIARIA SCRUM - PROYECTO RESOUND
-
-**Fecha:** 22/10/2025  
-**Hora de Inicio:** 17:30 AM  
-**Duración:** 120 minutos  
-
-### 👥 Asistentes
-- **Fernando Parra Salomón** (Scrum Master)  
-- **Carlos Crespo Clemente** (Product Owner)  
-- **Pablo Calderón Gómez** (DevOps/QA)  
-- **Samuel Vivas Jiménez** (Tech Lead)  
-
----
-
-### 🚀 Actualizaciones y Discusión
-
-#### 🔹 Uso de Links para Secuenciar Tareas
-Se han utilizado enlaces entre tareas en JIRA para establecer dependencias y definir el orden lógico de ejecución.
-
-#### 🔹 Uso de Labels para Agrupar Tareas
-Se implementaron etiquetas (labels) para clasificar y filtrar tareas según su tipo, módulo o prioridad, facilitando la búsqueda y organización.
-
-#### 🔹 Codificación en los Nombres para Ordenar y Agrupar Tareas
-Se aplicó un sistema de codificación en los nombres de las tareas para identificar fácilmente su relación con épicas o componentes específicos. (RF 1 / RF 1.1/ RF 2 / etc…)
-
-#### 🔹 Informe de Entrega
-Se elaboró el informe correspondiente a la entrega, detallando el progreso realizado.
-
----
-
-### 📅 Próxima Reunión Diaria
-
-**Fecha:** 29/10/2025  
-**Hora:** 17:30 AM  
-**Duración:** 120 minutos
-
 # Migración y gestión del proyecto en JIRA
 El objetivo de este trabajo es trasladar la planificación del proyecto desarrollado en la práctica 1 a la herramienta JIRA, con el fin de gestionar de forma más profesional el proceso de desarrollo y control del progreso.
 JIRA es una herramienta ampliamente utilizada en entornos ágiles para la gestión de proyectos de software, permitiendo organizar tareas, controlar sprints, establecer relaciones entre actividades y analizar métricas de rendimiento.
@@ -1186,7 +992,194 @@ La planificación del Sprint 3 se lleva a cabo inmediatamente después del cierr
 ## 4. Tareas de Gestión No Realizadas
 - Debido a que el Sprint 3 no ha podido completarse dentro del plazo planificado (muchas tareas en estado **EN CURSO** o con fechas de cierre lejanas al 28 de noviembre), algunas tareas de gestión no se realizarán ni se documentarán.
 
-# 📝 Actas de Reuniones Diarias Scrum – Proyecto RESOUND
+## 📝 ACTA PRIMERA REUNIÓN DIARIA SCRUM - PROYECTO RESOUND
+
+**Fecha:** 02/10/2025  
+**Sprint:** 1  
+**Día del Sprint:** 4 de 7  
+
+### 👥 Asistentes
+- **Fernando Parra Salomón** (Scrum Master)  
+- **Carlos Crespo Clemente** (Product Owner)  
+- **Pablo Calderón Gómez** (DevOps/QA)  
+
+---
+
+### 🚀 Actualizaciones
+
+Durante la presente reunión se ha verificado y dado por formalmente concluidas las siguientes fases críticas de planificación:
+
+#### 🔹 Análisis de Dependencias entre Requisitos
+Se ha finalizado el mapeo completo de las relaciones de precedencia e interdependencias entre todos los requisitos funcionales y no funcionales, estableciendo las secuencias de desarrollo óptimas.
+
+#### 🔹 Priorización del Product Backlog
+Se ha completado el proceso de jerarquización de todos los ítems del backlog, resultando en una lista priorizada y consensuada que guiará el desarrollo iterativo.
+
+#### 🔹 Estimación de Esfuerzo
+El equipo de desarrollo ha culminado la estimación detallada empleando el sistema de *story points*, proporcionando una base métrica sólida para la planificación de capacidades y la asignación de tareas en los sprints subsiguientes.
+
+### 📌 Compromisos para la Próxima Reunión
+
+Para la próxima reunión, el equipo se ha comprometido a avanzar en las siguientes actividades críticas de planificación:
+
+- Realizar el cálculo del esfuerzo requerido por el equipo para cada requisito y funcionalidad.  
+- Elaborar la estimación global del proyecto considerando alcance y recursos.  
+- Definir la planificación temporal del proyecto, adaptada al proceso de desarrollo Scrum con sprints de 1 semana.  
+- Calcular el coste total del proyecto basado en los costes horarios del equipo y las estimaciones de esfuerzo.  
+
+---
+
+### 📅 Próxima Reunión Diaria
+
+**Fecha:** 04/10/2025  
+**Hora:** 10:00 AM  
+**Duración:** 15 minutos máximo  
+
+---
+
+## 📝 ACTA SEGUNDA REUNIÓN DIARIA SCRUM - PROYECTO RESOUND
+
+**Fecha:** 04/10/2025  
+**Hora:** 17:30 AM  
+**Duración:** 120 minutos  
+
+### 👥 Asistentes
+- **Fernando Parra Salomón** (Scrum Master)  
+- **Carlos Crespo Clemente** (Product Owner)  
+- **Pablo Calderón Gómez** (DevOps/QA)  
+- **Samuel Vivas Jiménez** (Tech Lead)  
+
+---
+
+### 🚀 Actualizaciones
+
+#### 🔹 Cálculo de Esfuerzo por Requisito
+Se ha finalizado el cálculo detallado del esfuerzo (en horas/hombre) para cada requisito y funcionalidad, utilizando como base los *story points* asignados.
+
+#### 🔹 Estimación Global del Proyecto
+Se ha elaborado una estimación global que considera el alcance total priorizado y la capacidad del equipo, estableciendo una previsión de sprints necesarios.
+
+#### 🔹 Cálculo del Coste Total
+Basándose en las estimaciones de esfuerzo y los costes horarios del equipo, se ha calculado el coste total proyectado del proyecto.
+
+### 📌 Compromisos para la Próxima Reunión
+
+Para la siguiente reunión se realizará la **migración del proyecto a Project Libre** y se llevará a cabo la **revisión de toda la documentación**.
+
+---
+
+### 📅 Próxima Reunión Diaria
+
+**Fecha:** 08/10/2025  
+**Hora:** 17:30 AM  
+**Duración:** 120 minutos  
+
+---
+
+## 📝 ACTA TERCERA REUNIÓN DIARIA SCRUM - PROYECTO RESOUND
+
+**Fecha:** 08/10/2025  
+**Hora de Inicio:** 17:30 AM  
+**Duración:** 120 minutos  
+
+### 👥 Asistentes
+- **Fernando Parra Salomón** (Scrum Master)  
+- **Carlos Crespo Clemente** (Product Owner)  
+- **Pablo Calderón Gómez** (DevOps/QA)  
+- **Samuel Vivas Jiménez** (Tech Lead)  
+
+---
+
+### 🚀 Actualizaciones y Discusión
+
+#### 🔹 Migración a Project Libre
+Se ha finalizado la migración a *Project Libre*. El equipo verificó que la información de esfuerzos y dependencias se reflejara correctamente.
+
+#### 🔹 Revisión de Documentación
+Se confirmó que los documentos están completos, son consistentes entre sí y se almacenan en el repositorio designado.
+
+---
+
+### 📅 Próxima Reunión Diaria
+
+**Fecha:** 15/10/2025  
+**Hora:** 17:30 AM  
+**Duración:** 120 minutos
+
+## 📝 ACTA CUARTA REUNIÓN DIARIA SCRUM - PROYECTO RESOUND
+
+**Fecha:** 15/10/2025  
+**Hora de Inicio:** 17:30 AM  
+**Duración:** 120 minutos  
+
+### 👥 Asistentes
+- **Fernando Parra Salomón** (Scrum Master)  
+- **Carlos Crespo Clemente** (Product Owner)  
+- **Pablo Calderón Gómez** (DevOps/QA)  
+- **Samuel Vivas Jiménez** (Tech Lead)  
+
+---
+
+### 🚀 Actualizaciones y Discusión
+
+#### 🔹 Uso de Épicas
+Se han creado épicas en JIRA para agrupar tareas relacionadas y facilitar el seguimiento del avance por funcionalidades principales.
+
+#### 🔹 Subtareas
+Se ha establecido la creación de subtareas para detallar acciones específicas y dividir el trabajo entre varios miembros del equipo.
+
+#### 🔹 Sprints
+Se implementó la planificación en 3 Sprints de 1 semana cada uno y en ellos implementamos las tareas respectivas.
+
+#### 🔹 Tareas de Gestión
+Se incluyeron las tareas de gestión(Sprint Grooming,Planning,Review;Retrospective) en cada sprint.
+
+#### 🔹 Inclusión de descripciones de tareas
+Se ha incluido en la descripción de cada tarea su respectiva historia de usuario.
+
+---
+
+### 📅 Próxima Reunión Diaria
+
+**Fecha:** 22/10/2025  
+**Hora:** 17:30 AM  
+**Duración:** 120 minutos
+
+## 📝 ACTA QUINTA REUNIÓN DIARIA SCRUM - PROYECTO RESOUND
+
+**Fecha:** 22/10/2025  
+**Hora de Inicio:** 17:30 AM  
+**Duración:** 120 minutos  
+
+### 👥 Asistentes
+- **Fernando Parra Salomón** (Scrum Master)  
+- **Carlos Crespo Clemente** (Product Owner)  
+- **Pablo Calderón Gómez** (DevOps/QA)  
+- **Samuel Vivas Jiménez** (Tech Lead)  
+
+---
+
+### 🚀 Actualizaciones y Discusión
+
+#### 🔹 Uso de Links para Secuenciar Tareas
+Se han utilizado enlaces entre tareas en JIRA para establecer dependencias y definir el orden lógico de ejecución.
+
+#### 🔹 Uso de Labels para Agrupar Tareas
+Se implementaron etiquetas (labels) para clasificar y filtrar tareas según su tipo, módulo o prioridad, facilitando la búsqueda y organización.
+
+#### 🔹 Codificación en los Nombres para Ordenar y Agrupar Tareas
+Se aplicó un sistema de codificación en los nombres de las tareas para identificar fácilmente su relación con épicas o componentes específicos. (RF 1 / RF 1.1/ RF 2 / etc…)
+
+#### 🔹 Informe de Entrega
+Se elaboró el informe correspondiente a la entrega, detallando el progreso realizado.
+
+---
+
+### 📅 Próxima Reunión Diaria
+
+**Fecha:** 29/10/2025  
+**Hora:** 17:30 AM  
+**Duración:** 120 minutos
 
 ---
 
