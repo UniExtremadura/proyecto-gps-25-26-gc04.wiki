@@ -1015,20 +1015,46 @@ Este proceso de desarrollo, respaldado por la integración de **Jira y Git con S
 
 # Análisis de los Informes del Proyecto
 
-El análisis de los informes revela que el proyecto enfrentó un fuerte desajuste inicial en la planificación, aunque el flujo de trabajo posterior logró estabilizarse.
+El análisis de los informes de gestión y el backlog de los sprints revela que el equipo logró implementar correctamente la metodología de desarrollo (integración GIT + JIRA) a pesar de haber enfrentado graves problemas iniciales de planificación y gestión del alcance.
 
-## 1. Fracaso en la Planificación Inicial
-- El **Burndown del Sprint 1** muestra que la planificación fue irreal.  
-- La línea de trabajo completado se estancó y el **alcance se expandió drásticamente** (de 38 a más de 60 horas).  
-- Esto resultó en un **retraso significativo** en la entrega del sprint.
+---
 
-## 2. Estabilización del Flujo
-- El **Diagrama de Flujo Acumulado** confirma que el equipo logró **estabilizar la tasa de finalización del trabajo** tras el 5 de noviembre.  
-- A partir de ese momento, las entregas comenzaron a ajustarse a un ritmo más predecible.
+## 1. Desempeño y Desafíos del Sprint 1 (Burndown)
+El Gráfico Burndown del Sprint 1 (29 de octubre - 5 de noviembre) confirma que la ejecución se desvió significativamente del plan ideal:
 
-## 3. Riesgo Actual del Backlog
-- A pesar de la estabilización, el retraso acumulado ha provocado que numerosas funcionalidades clave de **reproducción y valoración** (RF-6.x, RF-8.x) se encuentren en estado **EN CURSO** en el Sprint 3.  
-- Esto indica que el proyecto **está fuera de su calendario original** y requiere atención para cumplir los plazos futuros.
+- **Estancamiento del Trabajo:**  
+  La línea de trabajo completado (verde) se mantuvo en cero horas durante casi todo el período, reflejando problemas iniciales de bloqueos o configuración.
+
+- **Expansión del Alcance (Scope Creep):**  
+  El alcance (línea roja) aumentó drásticamente de 38 a más de 60 horas cerca del 23 de noviembre, demostrando que la planificación inicial fue irreal y hubo reestimación masiva o adición de trabajo.
+
+- **Retraso en la Finalización:**  
+  El sprint se extendió considerablemente más allá de su fecha de finalización prevista (5 de noviembre).
+
+---
+
+## 2. Flujo Acumulado y Estabilidad del Backlog
+El Diagrama de Flujo Acumulado (25 de octubre - 23 de noviembre) muestra una acumulación estable de la carga de trabajo total (capa morada) en aproximadamente 125 actividades.
+
+- **Progreso Constante:**  
+  El trabajo finalizado (capa verde) muestra un incremento constante a partir del 5 de noviembre, lo que indica que, a pesar de los problemas del Sprint 1, el equipo logró estabilizar el flujo de trabajo en los sprints posteriores (Sprint 2 y parte del 3).
+
+---
+
+## 3. Consecuencias en el Backlog (Sprints 1, 2 y 3)
+El tablero de tareas refleja directamente los desafíos iniciales:
+
+- **Sprint 1 y 2 (Cerrados):**  
+  La mayoría de las funcionalidades básicas fueron completadas y marcadas como **FINALIZADA**:  
+  - Registro/Login RF-1.x  
+  - Perfiles RF-2.x  
+  - Subida de Contenido RF-3.x  
+  - Precios RF-4.x  
+  - Compras RF-5.x
+
+- **Sprint 3 (Abierto):**  
+  Las dificultades previas provocaron que muchas funcionalidades de interacción y reproducción avanzada (RF-5.3, RF-6.x, RF-7.x, RF-8.x, RF-9.x, RF-10.x) se movieran al Sprint 3, donde permanecen en estado **EN CURSO**, indicando que el equipo no ha logrado ponerse al día con el plan original del proyecto.
+
 
 <img src="https://github.com/user-attachments/assets/3d5f53bc-53a8-4606-be97-99a2d8d6092d" alt="Imagen 1" width="1200">
 <img src="https://github.com/user-attachments/assets/6eecf6d6-e4c2-4ce6-a57f-c9d6452b0e47" alt="Imagen 2" width="1200">
