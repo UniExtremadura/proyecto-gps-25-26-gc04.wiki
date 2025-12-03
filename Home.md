@@ -13,12 +13,12 @@ En esencia, nuestra misión va más allá de la distribución: **empoderamos a l
 Los roles clave son: el **Product Owner** (define el “qué”), el **Scrum Master** (facilita el proceso) y el **Equipo de Desarrollo** (define el “cómo”).
 # 
 
-| **ROL**           | **TRABAJADOR**              | **COSTE/HORA** |
+| **ROL** | **TRABAJADOR** | **COSTE/HORA** |
 |-------------------|-----------------------------|----------------|
-| *Product Owner*   | Carlos Crespo Clemente      | 25 €/h         |
-| *Scrum Master*    | Fernando Parra Salomón      | 23 €/h         |
-| *Tech Lead*       | Samuel Vivas Jiménez        | 30 €/h         |
-| *DevOps/QA*       | Pablo Calderón Gómez        | 20 €/h         |
+| *Product Owner* | Carlos Crespo Clemente      | 25 €/h         |
+| *Scrum Master* | Fernando Parra Salomón      | 23 €/h         |
+| *Tech Lead* | Samuel Vivas Jiménez        | 30 €/h         |
+| *DevOps/QA* | Pablo Calderón Gómez        | 20 €/h         |
 
 ---
 
@@ -113,83 +113,65 @@ El objetivo de la **Definition of Done (DoD)** es asegurar que cualquier histori
 ## RF1: Registro y autenticación de usuarios (artistas y oyentes)
 
 ### Registro de oyente
-**Historia de usuario:**  
-Como oyente, quiero crear una cuenta con mi email para poder acceder a la plataforma.
+**Historia de usuario:** Como oyente, quiero crear una cuenta con mi email para poder acceder a la plataforma.
 
-**Subtareas / Criterios técnicos:**  
-- Ingresar nombre, email y contraseña.  
+**Subtareas / Criterios técnicos:** - Ingresar nombre, email y contraseña.  
 - Verificar la contraseña y usuario correctamente.
 
-**Criterios de aceptación (cliente):**  
-- El formulario de registro acepta nombre, email y contraseña y muestra errores claros si faltan campos.  
+**Criterios de aceptación (cliente):** - El formulario de registro acepta nombre, email y contraseña y muestra errores claros si faltan campos.  
 - No se permite registro con email ya existente; se muestra mensaje claro.  
 - La contraseña debe cumplir la política definida (mínimo 8 caracteres, incluir letra y número) y se valida antes de enviar.  
 - Tras registro exitoso, el usuario recibe confirmación visual y (si aplica) correo de verificación.  
 - El usuario puede iniciar sesión inmediatamente si se ha confirmado el email (según política).
 
 ### Registro de artista
-**Historia de usuario:**  
-Como artista, quiero crear una cuenta con mis datos para poder subir música.
+**Historia de usuario:** Como artista, quiero crear una cuenta con mis datos para poder subir música.
 
-**Subtareas / Criterios técnicos:**  
-- Ingresar nombre artístico, email y contraseña.  
+**Subtareas / Criterios técnicos:** - Ingresar nombre artístico, email y contraseña.  
 - Verificar la contraseña y usuario correctamente.
 
-**Criterios de aceptación (cliente):**  
-- El formulario permite registrar nombre artístico, email y contraseña; muestra mensajes de error claros por campos inválidos o email duplicado.  
+**Criterios de aceptación (cliente):** - El formulario permite registrar nombre artístico, email y contraseña; muestra mensajes de error claros por campos inválidos o email duplicado.  
 - Restricciones de formato aplicadas.  
 - El artista puede acceder a la sección de subida de música tras iniciar sesión.
 
 ### Inicio de sesión
-**Historia de usuario:**  
-Como usuario registrado (oyente o artista), quiero iniciar sesión para acceder a mi perfil.
+**Historia de usuario:** Como usuario registrado (oyente o artista), quiero iniciar sesión para acceder a mi perfil.
 
-**Subtareas / Criterios técnicos:**  
-- Ingresar email y contraseña.  
+**Subtareas / Criterios técnicos:** - Ingresar email y contraseña.  
 - Validar credenciales contra la base de datos.
 
-**Criterios de aceptación (cliente):**  
-- Un usuario con credenciales correctas accede a su dashboard y ve su nombre.
+**Criterios de aceptación (cliente):** - Un usuario con credenciales correctas accede a su dashboard y ve su nombre.
 
 ---
 
 ## RF2: Gestión de perfiles de artista
 
 ### Edición de perfil de artista
-**Historia de usuario:**  
-Como artista, quiero editar mi perfil para mantener mi información actualizada.
+**Historia de usuario:** Como artista, quiero editar mi perfil para mantener mi información actualizada.
 
-**Subtareas / Criterios técnicos:**  
-- Modificar nombre artístico o imagen.  
+**Subtareas / Criterios técnicos:** - Modificar nombre artístico o imagen.  
 - Validar campos obligatorios.  
 - Guardar cambios en la base de datos.
 
-**Criterios de aceptación (cliente):**  
-- El artista puede modificar y guardar nombre artístico e imagen; cambios se reflejan inmediatamente en su perfil público.  
+**Criterios de aceptación (cliente):** - El artista puede modificar y guardar nombre artístico e imagen; cambios se reflejan inmediatamente en su perfil público.  
 - Validaciones activas: campos obligatorios y formatos.
 
 ### Visualización de perfil de artista
-**Historia de usuario:**  
-Como oyente, quiero visualizar el perfil de un artista para conocer su información y música.
+**Historia de usuario:** Como oyente, quiero visualizar el perfil de un artista para conocer su información y música.
 
-**Subtareas / Criterios técnicos:**  
-- Mostrar nombre artístico e imagen.  
+**Subtareas / Criterios técnicos:** - Mostrar nombre artístico e imagen.  
 - Listar canciones publicadas del artista.
 
-**Criterios de aceptación (cliente):**  
-- Perfil público muestra nombre, imagen, biografía (si existe) y catálogo de canciones/álbums.  
+**Criterios de aceptación (cliente):** - Perfil público muestra nombre, imagen, biografía (si existe) y catálogo de canciones/álbums.  
 - Cada canción/álbum enlaza a su reproductor o página de detalle y muestra precio si aplica.
 
 ### Eliminación de perfil de artista
-**Historia de usuario:**  
-Como artista, quiero poder eliminar mi perfil si ya no deseo usar la plataforma.
+**Historia de usuario:** Como artista, quiero poder eliminar mi perfil si ya no deseo usar la plataforma.
 
-**Subtareas / Criterios técnicos:**  
-- Confirmar la acción antes de eliminar.  
+**Subtareas / Criterios técnicos:** - Confirmar la acción antes de eliminar.  
 - Eliminar todos los datos asociados al perfil.
 
-**Criterios de aceptación (cliente):**  
-- El artista debe confirmar la eliminación mediante diálogo de confirmación (y, si procede, re-ingresar contraseña).  
+**Criterios de aceptación (cliente):** - El artista debe confirmar la eliminación mediante diálogo de confirmación (y, si procede, re-ingresar contraseña).  
 - Tras confirmación, todos los datos personales y contenidos (según política de retención) se eliminan.
 
 ---
@@ -197,33 +179,27 @@ Como artista, quiero poder eliminar mi perfil si ya no deseo usar la plataforma.
 ## RF3: Subida de contenido musical (álbumes, canciones sueltas, demos)
 
 ### Subida de canciones sueltas
-**Historia de usuario:**  
-Como artista, quiero subir canciones individuales para que los oyentes puedan escucharlas en la plataforma.
+**Historia de usuario:** Como artista, quiero subir canciones individuales para que los oyentes puedan escucharlas en la plataforma.
 
-**Subtareas / Criterios técnicos:**  
-- Seleccionar archivo de audio en formato válido (mp3).  
+**Subtareas / Criterios técnicos:** - Seleccionar archivo de audio en formato válido (mp3).  
 - Ingresar título de la canción y género.  
 - Subir portada opcional.  
 - Validar tamaño máximo permitido del archivo.  
 - Guardar la canción en el perfil del artista.
 
-**Criterios de aceptación (cliente):**  
-- El sistema acepta mp3 y rechaza formatos no permitidos.  
+**Criterios de aceptación (cliente):** - El sistema acepta mp3 y rechaza formatos no permitidos.  
 - La canción aparece en el catálogo del artista tras subida y está disponible para streaming y/o venta según configuración.  
 - Metadatos (título, género, portada) se muestran correctamente en el reproductor y en el perfil.
 
 ### Subida de álbumes
-**Historia de usuario:**  
-Como artista, quiero subir un álbum completo para que los oyentes puedan escuchar todas las canciones agrupadas.
+**Historia de usuario:** Como artista, quiero subir un álbum completo para que los oyentes puedan escuchar todas las canciones agrupadas.
 
-**Subtareas / Criterios técnicos:**  
-- Ingresar título del álbum y año de publicación.  
+**Subtareas / Criterios técnicos:** - Ingresar título del álbum y año de publicación.  
 - Subir portada del álbum.  
 - Subir múltiples canciones asociadas al álbum.  
 - Guardar el álbum en el perfil del artista.
 
-**Criterios de aceptación (cliente):**  
-- El álbum aparece como entidad con portada, título, año y lista de pistas.  
+**Criterios de aceptación (cliente):** - El álbum aparece como entidad con portada, título, año y lista de pistas.  
 - Todas las pistas asociadas quedan vinculadas al álbum y se pueden reproducir/comprar individualmente.
 
 ---
@@ -231,79 +207,61 @@ Como artista, quiero subir un álbum completo para que los oyentes puedan escuch
 ## RF4: Gestión de precios
 
 ### Establecer precio de canciones y álbumes
-**Historia de usuario:**  
-Como artista, quiero definir el precio de mis canciones y álbumes para poder vender mi música en la plataforma.
+**Historia de usuario:** Como artista, quiero definir el precio de mis canciones y álbumes para poder vender mi música en la plataforma.
 
-**Subtareas / Criterios técnicos:**  
-- Ingresar precio para cada canción o álbum.  
+**Subtareas / Criterios técnicos:** - Ingresar precio para cada canción o álbum.  
 - Guardar el precio en la base de datos asociada al contenido.
 
-**Criterios de aceptación (cliente):**  
-- El precio se muestra correctamente en las páginas.  
+**Criterios de aceptación (cliente):** - El precio se muestra correctamente en las páginas.  
 - El sistema valida formato de precio (moneda, decimales).
 
 ### Modificar precios de canciones y álbumes
-**Historia de usuario:**  
-Como artista, quiero actualizar el precio de mi música para ajustar mis ventas según el mercado.
+**Historia de usuario:** Como artista, quiero actualizar el precio de mi música para ajustar mis ventas según el mercado.
 
-**Subtareas / Criterios técnicos:**  
-- Seleccionar contenido existente.  
+**Subtareas / Criterios técnicos:** - Seleccionar contenido existente.  
 - Cambiar el precio y guardar los cambios.
 
-**Criterios de aceptación (cliente):**  
-- El artista puede actualizar precio.  
+**Criterios de aceptación (cliente):** - El artista puede actualizar precio.  
 - Las compras ya completadas no se afectan retroactivamente.
 
 ### Visualización de precios para oyentes
-**Historia de usuario:**  
-Como oyente, quiero ver el precio de canciones y álbumes antes de comprarlos para decidir si los adquiero.
+**Historia de usuario:** Como oyente, quiero ver el precio de canciones y álbumes antes de comprarlos para decidir si los adquiero.
 
-**Subtareas / Criterios técnicos:**  
-- Mostrar precio junto al contenido.
+**Subtareas / Criterios técnicos:** - Mostrar precio junto al contenido.
 
-**Criterios de aceptación (cliente):**  
-- Precio visible en listado, página de detalle y en el reproductor si aplica.
+**Criterios de aceptación (cliente):** - Precio visible en listado, página de detalle y en el reproductor si aplica.
 
 ---
 
 ## RF5: Venta directa de música
 
 ### Compra de canciones sueltas
-**Historia de usuario:**  
-Como oyente, quiero comprar canciones individuales para poder escucharlas de manera permanente.
+**Historia de usuario:** Como oyente, quiero comprar canciones individuales para poder escucharlas de manera permanente.
 
-**Subtareas / Criterios técnicos:**  
-- Seleccionar la canción deseada.  
+**Subtareas / Criterios técnicos:** - Seleccionar la canción deseada.  
 - Realizar el pago mediante método disponible.  
 - Confirmar la compra y agregar la canción a la biblioteca del usuario.
 
-**Criterios de aceptación (cliente):**  
-- Checkout procesa pago y muestra confirmación de compra.  
+**Criterios de aceptación (cliente):** - Checkout procesa pago y muestra confirmación de compra.  
 - Tras compra, la canción aparece en la biblioteca del usuario y es descargable/streamable según la política.
 
 ### Compra de álbumes completos
-**Historia de usuario:**  
-Como oyente, quiero comprar un álbum completo para obtener todas las canciones de un artista en un solo pago.
+**Historia de usuario:** Como oyente, quiero comprar un álbum completo para obtener todas las canciones de un artista en un solo pago.
 
-**Subtareas / Criterios técnicos:**  
-- Seleccionar el álbum.  
+**Subtareas / Criterios técnicos:** - Seleccionar el álbum.  
 - Ver el precio total y desglose de canciones si aplica.  
 - Realizar el pago y recibir confirmación.  
 - Agregar automáticamente todas las canciones del álbum a la biblioteca del usuario.
 
-**Criterios de aceptación (cliente):**  
-- Al pagar el álbum, todas las pistas asociadas se agregan correctamente a la biblioteca.  
+**Criterios de aceptación (cliente):** - Al pagar el álbum, todas las pistas asociadas se agregan correctamente a la biblioteca.  
 - Comprobante de compra entregado.
 
 ### Recepción de comprobante de compra
-**Historia de usuario:**  
-Como oyente, quiero recibir un comprobante de compra para tener constancia de mi transacción.
+**Historia de usuario:** Como oyente, quiero recibir un comprobante de compra para tener constancia de mi transacción.
 
-**Subtareas / Criterios técnicos:**  
-- Mostrar confirmación de compra en la interfaz.
+**Subtareas / Criterios técnicos:** - Mostrar confirmación de compra en la interfaz.
 
-**Criterios de aceptación (cliente):**  
-- Tras compra el usuario ve una pantalla de confirmación y recibe un comprobante (en pantalla y/o por email).  
+**Criterios de aceptación (cliente):** - Tras compra el usuario ve una pantalla de confirmación y recibe un comprobante (en pantalla y/o por email).  
 - El comprobante es descargable en PDF (si se decide implementar).
 
 ---
@@ -311,44 +269,35 @@ Como oyente, quiero recibir un comprobante de compra para tener constancia de mi
 ## RF6: Streaming de música
 
 ### Reproducción de canciones
-**Historia de usuario:**  
-Como oyente, quiero reproducir canciones en línea para poder escucharlas sin descargarlas.
+**Historia de usuario:** Como oyente, quiero reproducir canciones en línea para poder escucharlas sin descargarlas.
 
-**Subtareas / Criterios técnicos:**  
-- Seleccionar canción desde catálogo o perfil de artista.  
+**Subtareas / Criterios técnicos:** - Seleccionar canción desde catálogo o perfil de artista.  
 - Iniciar reproducción en streaming sin interrupciones.  
 - Mostrar controles de reproducción (play, pausa, siguiente, anterior).  
 - Mostrar información de la canción en reproducción (título, artista, portada).
 
-**Criterios de aceptación (cliente):**  
-- Controles funcionan y actualizan UI correctamente.  
+**Criterios de aceptación (cliente):** - Controles funcionan y actualizan UI correctamente.  
 - Metadatos (título, artista, portada) se muestran mientras suena la canción.
 
 ### Creación de listas de reproducción
-**Historia de usuario:**  
-Como oyente, quiero crear listas personalizadas para organizar mi música.
+**Historia de usuario:** Como oyente, quiero crear listas personalizadas para organizar mi música.
 
-**Subtareas / Criterios técnicos:**  
-- Crear nueva lista con nombre personalizado.  
+**Subtareas / Criterios técnicos:** - Crear nueva lista con nombre personalizado.  
 - Añadir o eliminar canciones de la lista.  
 - Reproducir lista completa en orden o aleatorio.  
 - Guardar listas en la cuenta del usuario.
 
-**Criterios de aceptación (cliente):**  
-- El usuario puede crear, renombrar y eliminar playlists; cambios persisten entre sesiones.  
+**Criterios de aceptación (cliente):** - El usuario puede crear, renombrar y eliminar playlists; cambios persisten entre sesiones.  
 - Añadir/eliminar canciones actualiza la lista inmediatamente.
 
 ### Modo aleatorio y repetición
-**Historia de usuario:**  
-Como oyente, quiero reproducir canciones en modo aleatorio o en repetición para personalizar mi experiencia de escucha.
+**Historia de usuario:** Como oyente, quiero reproducir canciones en modo aleatorio o en repetición para personalizar mi experiencia de escucha.
 
-**Subtareas / Criterios técnicos:**  
-- Activar/desactivar modo aleatorio.  
+**Subtareas / Criterios técnicos:** - Activar/desactivar modo aleatorio.  
 - Activar/desactivar repetición de una canción o lista.  
 - Mantener configuración al cambiar de lista o sesión.
 
-**Criterios de aceptación (cliente):**  
-- Los modos activados afectan la reproducción según lo esperado y la preferencia se guarda en la cuenta si el usuario lo desea.  
+**Criterios de aceptación (cliente):** - Los modos activados afectan la reproducción según lo esperado y la preferencia se guarda en la cuenta si el usuario lo desea.  
 - UI indica claramente el estado (aleatorio/repetir).
 
 ---
@@ -356,44 +305,35 @@ Como oyente, quiero reproducir canciones en modo aleatorio o en repetición para
 ## RF7: Integración con herramientas de marketing
 
 ### Compartir contenido en redes sociales
-**Historia de usuario:**  
-Como artista, quiero compartir mis canciones y álbumes directamente en redes sociales para promocionar mi música.
+**Historia de usuario:** Como artista, quiero compartir mis canciones y álbumes directamente en redes sociales para promocionar mi música.
 
-**Subtareas / Criterios técnicos:**  
-- Botón de compartir en plataformas como Instagram, X, Facebook, etc.  
+**Subtareas / Criterios técnicos:** - Botón de compartir en plataformas como Instagram, X, Facebook, etc.  
 - Posibilidad de compartir desde el perfil o desde el reproductor.
 
-**Criterios de aceptación (cliente):**  
-- El botón de compartir está disponible y funciona sin abrir ventanas emergentes bloqueadas por el navegador.
+**Criterios de aceptación (cliente):** - El botón de compartir está disponible y funciona sin abrir ventanas emergentes bloqueadas por el navegador.
 
 ---
 
 ## RF8: Sistema de retroalimentación del usuario (comentarios, valoraciones)
 
 ### Comentarios en canciones y álbumes
-**Historia de usuario:**  
-Como oyente, quiero dejar comentarios en las canciones y álbumes que escucho para compartir mi opinión.
+**Historia de usuario:** Como oyente, quiero dejar comentarios en las canciones y álbumes que escucho para compartir mi opinión.
 
-**Subtareas / Criterios técnicos:**  
-- Campo de texto para añadir comentario.  
+**Subtareas / Criterios técnicos:** - Campo de texto para añadir comentario.  
 - Validar longitud y lenguaje del comentario.  
 - Mostrar comentarios con nombre del usuario y fecha.
 
-**Criterios de aceptación (cliente):**  
-- Usuarios registrados pueden publicar comentarios; comentarios cumplen límites de longitud y pasan filtro de lenguaje/abusos.  
+**Criterios de aceptación (cliente):** - Usuarios registrados pueden publicar comentarios; comentarios cumplen límites de longitud y pasan filtro de lenguaje/abusos.  
 - Los comentarios se muestran con nombre visible (según política de privacidad) y se listan en orden cronológico.
 
 ### Valoraciones con estrellas o puntuación
-**Historia de usuario:**  
-Como oyente, quiero calificar el contenido musical para expresar mi nivel de satisfacción.
+**Historia de usuario:** Como oyente, quiero calificar el contenido musical para expresar mi nivel de satisfacción.
 
-**Subtareas / Criterios técnicos:**  
-- Selección de puntuación (por ejemplo, de 1 a 5 estrellas).  
+**Subtareas / Criterios técnicos:** - Selección de puntuación (por ejemplo, de 1 a 5 estrellas).  
 - Permitir una sola valoración por usuario.  
 - Mostrar promedio de puntuaciones y número total de valoraciones.
 
-**Criterios de aceptación (cliente):**  
-- El usuario puede valorar una vez.  
+**Criterios de aceptación (cliente):** - El usuario puede valorar una vez.  
 - La media y el número total se actualizan inmediatamente tras cada valoración.  
 - Visualización clara de la puntuación media y recuento en la página del contenido.
 
@@ -402,61 +342,46 @@ Como oyente, quiero calificar el contenido musical para expresar mi nivel de sat
 ## RF9: Panel de control del artista con estadísticas de rendimiento
 
 ### Estadísticas de reproducción
-**Historia de usuario:**  
-Como artista, quiero ver cuántas veces se ha reproducido mi contenido para conocer su alcance.
+**Historia de usuario:** Como artista, quiero ver cuántas veces se ha reproducido mi contenido para conocer su alcance.
 
-**Subtareas / Criterios técnicos:**  
-- Mostrar número total de reproducciones por canción/álbum.  
+**Subtareas / Criterios técnicos:** - Mostrar número total de reproducciones por canción/álbum.  
 - Mostrar estadísticas por día, semana, mes y año.
 
-**Criterios de aceptación (cliente):**  
-- Panel muestra reproducciones totales y series temporales (día/semana/mes/año) y permite filtrar por rango.  
+**Criterios de aceptación (cliente):** - Panel muestra reproducciones totales y series temporales (día/semana/mes/año) y permite filtrar por rango.  
 - Datos son correctos y actualizados según la ventana de tiempo acordada.
 
 ### Ingresos generados
-**Historia de usuario:**  
-Como artista, quiero consultar los ingresos obtenidos por ventas de mi música para llevar el control financiero.
+**Historia de usuario:** Como artista, quiero consultar los ingresos obtenidos por ventas de mi música para llevar el control financiero.
 
-**Subtareas / Criterios técnicos:**  
-- Mostrar ingresos por canción y álbum.
+**Subtareas / Criterios técnicos:** - Mostrar ingresos por canción y álbum.
 
-**Criterios de aceptación (cliente):**  
-- Los ingresos se muestran desglosados por producto y periodo; se indica claramente cualquier comisión o retención aplicada.  
+**Criterios de aceptación (cliente):** - Los ingresos se muestran desglosados por producto y periodo; se indica claramente cualquier comisión o retención aplicada.  
 - Datos coinciden con los comprobantes de venta y se puede exportar el informe.
 
 ### Gestión de contenido desde el panel
-**Historia de usuario:**  
-Como artista, quiero acceder a herramientas para editar, subir o eliminar contenido desde mi panel.
+**Historia de usuario:** Como artista, quiero acceder a herramientas para editar, subir o eliminar contenido desde mi panel.
 
-**Subtareas / Criterios técnicos:**  
-- Accesos rápidos a subir nueva música o modificar perfiles.
+**Subtareas / Criterios técnicos:** - Accesos rápidos a subir nueva música o modificar perfiles.
 
-**Criterios de aceptación (cliente):**  
-- Desde el panel el artista puede acceder a las funciones de gestión (subida/edición/eliminación).
+**Criterios de aceptación (cliente):** - Desde el panel el artista puede acceder a las funciones de gestión (subida/edición/eliminación).
 
 ---
 
 ## RF10: Sistema de soporte y contacto
 
 ### Envío correos para soporte
-**Historia de usuario:**  
-Como usuario, quiero enviar correos a soporte detallando mis problemas para recibir asistencia estructurada.
+**Historia de usuario:** Como usuario, quiero enviar correos a soporte detallando mis problemas para recibir asistencia estructurada.
 
-**Subtareas / Criterios técnicos:**  
-- Crear correo con título y descripción del problema.
+**Subtareas / Criterios técnicos:** - Crear correo con título y descripción del problema.
 
-**Criterios de aceptación (cliente):**  
-- Usuario puede enviar ticket/correo con título, descripción y (opcional) adjuntos.
+**Criterios de aceptación (cliente):** - Usuario puede enviar ticket/correo con título, descripción y (opcional) adjuntos.
 
 ### FAQ
-**Historia de usuario:**  
-Como usuario, quiero consultar preguntas frecuentes y artículos de ayuda para resolver problemas comunes sin necesidad de contactar soporte.
+**Historia de usuario:** Como usuario, quiero consultar preguntas frecuentes y artículos de ayuda para resolver problemas comunes sin necesidad de contactar soporte.
 
-**Subtareas / Criterios técnicos:**  
-- Acceder a preguntas frecuentes.
+**Subtareas / Criterios técnicos:** - Acceder a preguntas frecuentes.
 
-**Criterios de aceptación (cliente):**  
-- FAQ accesible desde la interfaz y es buscable; cada artículo tiene título, cuerpo.  
+**Criterios de aceptación (cliente):** - FAQ accesible desde la interfaz y es buscable; cada artículo tiene título, cuerpo.  
 - FAQ resuelve los casos comunes.
 
 
@@ -617,43 +542,37 @@ Los requisitos no funcionales se debe identificar los atributos de calidad desea
 ## Sprint 1 — Registro, Contenido y Comercio (29/10/25 – 5/11/25)
 Este sprint se centra en la base del sistema y las funcionalidades esenciales para que artistas y oyentes puedan empezar a usar la plataforma.
 
-**Requisitos cubiertos:**  
-- RF1: Registro y autenticación de usuarios  
+**Requisitos cubiertos:** - RF1: Registro y autenticación de usuarios  
 - RF3: Subida de contenido musical  
 - RF4: Gestión de precios  
 - RF5: Venta directa de música (inicio)
 
-**Objetivo del sprint:**  
-Establecer la base del producto: usuarios funcionando, artistas subiendo música y primeros elementos de monetización.
+**Objetivo del sprint:** Establecer la base del producto: usuarios funcionando, artistas subiendo música y primeros elementos de monetización.
 
 ---
 
 ## Sprint 2 — Compra, Listas de Reproducción, Gestión de Perfiles y Soporte (5/11/25 – 12/11/25)
 Este sprint amplía y completa las funcionalidades que permiten al usuario gestionar su experiencia dentro de la plataforma.
 
-**Requisitos cubiertos:**  
-- RF5: Compra de música  
+**Requisitos cubiertos:** - RF5: Compra de música  
 - RF6: Streaming y listas de reproducción  
 - RF2: Gestión de perfiles de artista  
 - RF9: Panel del artista (estadísticas)  
 - RF10: Sistema de soporte y contacto
 
-**Objetivo del sprint:**  
-Dar soporte completo a la interacción del usuario con el contenido y habilitar funciones clave del artista.
+**Objetivo del sprint:** Dar soporte completo a la interacción del usuario con el contenido y habilitar funciones clave del artista.
 
 ---
 
 ## Sprint 3 — Redes Sociales, Retroalimentación, Panel y Reproducción (12/11/25 – 21/11/25)
 Este sprint cierra las funcionalidades del sistema incorporando interacción, retroalimentación y opciones avanzadas de reproducción.
 
-**Requisitos cubiertos:**  
-- RF7: Integración con herramientas de marketing  
+**Requisitos cubiertos:** - RF7: Integración con herramientas de marketing  
 - RF8: Retroalimentación del usuario  
 - RF9: Gestión de contenido desde el panel del artista  
 - RF6: Reproducción de canciones, modo aleatorio y repetición
 
-**Objetivo del sprint:**  
-Completar la plataforma con funciones sociales, métricas avanzadas y mejorar la experiencia de escucha.
+**Objetivo del sprint:** Completar la plataforma con funciones sociales, métricas avanzadas y mejorar la experiencia de escucha.
 
 ---
 
@@ -662,8 +581,7 @@ El flujo sigue este ciclo:
 
 1. **Product Backlog/Sprint Grooming:** El PO prioriza las historias de usuario.  
 2. **Sprint Planning:** El equipo selecciona tareas del backlog para el Sprint de 1 semana. 
-3. **Sprint (1 semana):**  
-   - El equipo desarrolla las tareas.  
+3. **Sprint (1 semana):** - El equipo desarrolla las tareas.  
    - Reunión de sincronización (cada 3 días) para revisar avances y bloqueos.  
 4. **Sprint Review:** Al final de la semana, se presenta el incremento funcional al PO/Cliente.  
 5. **Sprint Retrospective:** El equipo analiza qué mejorar para el próximo sprint.  
@@ -688,16 +606,13 @@ Esta granularidad adecuada nos permitirá realizar una validación efectiva medi
 
 Los requisitos en el backlog se dividen en tres niveles de prioridad: **Alta (High)**, **Media (Medium)** y **Baja (Low)**.
 
-- **Prioridad Alta (High):**  
-  Son los elementos más críticos y urgentes, esenciales para la funcionalidad básica del sistema o para resolver problemas que bloquean su uso. Deben abordarse de inmediato.  
+- **Prioridad Alta (High):** Son los elementos más críticos y urgentes, esenciales para la funcionalidad básica del sistema o para resolver problemas que bloquean su uso. Deben abordarse de inmediato.  
   *Ejemplos:* autenticación, registro y subida de contenido.
 
-- **Prioridad Media (Medium):**  
-  Representan funcionalidades importantes o mejoras que aportan valor al producto, pero no son imprescindibles para el lanzamiento inmediato o el uso continuo. Se trabajarán después de las de prioridad alta.  
+- **Prioridad Media (Medium):** Representan funcionalidades importantes o mejoras que aportan valor al producto, pero no son imprescindibles para el lanzamiento inmediato o el uso continuo. Se trabajarán después de las de prioridad alta.  
   *Ejemplos:* edición de perfiles, recepción de comprobantes de compra.
 
-- **Prioridad Baja (Low):**  
-  Son elementos que pueden posponerse, como refinamientos o integraciones secundarias, que se realizarán si el tiempo y los recursos lo permiten.
+- **Prioridad Baja (Low):** Son elementos que pueden posponerse, como refinamientos o integraciones secundarias, que se realizarán si el tiempo y los recursos lo permiten.
 
 # Estimación del Esfuerzo
 
@@ -705,24 +620,19 @@ Para estimar el esfuerzo necesario para desarrollar cada historia de usuario, el
 
 ## Proceso seguido
 
-1. **Análisis inicial de cada historia**  
-   Antes de estimar, el equipo revisaba el contenido de la historia de usuario para asegurarse de que todos comprendían qué se debía implementar. Cuando surgían dudas, se aclaraban en ese momento para evitar confusiones posteriores.
+1. **Análisis inicial de cada historia** Antes de estimar, el equipo revisaba el contenido de la historia de usuario para asegurarse de que todos comprendían qué se debía implementar. Cuando surgían dudas, se aclaraban en ese momento para evitar confusiones posteriores.
 
-2. **Breve discusión técnica**  
-   Se comentaban aspectos relevantes como:  
+2. **Breve discusión técnica** Se comentaban aspectos relevantes como:  
    - Complejidad técnica  
    - Dependencias con otras tareas  
    - Posibles riesgos o casos particulares  
    - Trabajo adicional necesario (pruebas, validaciones, integración, etc.)
 
-3. **Selección de estimaciones**  
-   Cada miembro del equipo elegía de manera individual una carta con un número que representaba las horas que creíamos que tardaríamos en implementar ese requisito.
+3. **Selección de estimaciones** Cada miembro del equipo elegía de manera individual una carta con un número que representaba las horas que creíamos que tardaríamos en implementar ese requisito.
 
-4. **Revelación simultánea de las cartas**  
-   Las estimaciones se mostraban al mismo tiempo para asegurar que cada persona diera su opinión sin estar influenciada por la de los demás.
+4. **Revelación simultánea de las cartas** Las estimaciones se mostraban al mismo tiempo para asegurar que cada persona diera su opinión sin estar influenciada por la de los demás.
 
-5. **Revisión de discrepancias**  
-   Cuando había diferencias significativas entre las estimaciones, se comentaban las razones. Esto normalmente permitía identificar aspectos que algunos miembros no habían considerado. Tras la discusión, se realizaba una nueva votación hasta llegar a un acuerdo.
+5. **Revisión de discrepancias** Cuando había diferencias significativas entre las estimaciones, se comentaban las razones. Esto normalmente permitía identificar aspectos que algunos miembros no habían considerado. Tras la discusión, se realizaba una nueva votación hasta llegar a un acuerdo.
 
 #Diagrama de Precedencias
 
@@ -834,38 +744,32 @@ El análisis de los informes de gestión y el backlog de los sprints revela que 
 ## 1. Desempeño y Desafíos del Sprint 1 (Burndown)
 El Gráfico Burndown del Sprint 1 (29 de octubre - 5 de noviembre) confirma que la ejecución se desvió significativamente del plan ideal:
 
-- **Estancamiento del Trabajo:**  
-  La línea de trabajo completado (verde) se mantuvo en cero horas durante casi todo el período, reflejando problemas iniciales de bloqueos o configuración.
+- **Estancamiento del Trabajo:** La línea de trabajo completado (verde) se mantuvo en cero horas durante casi todo el período, reflejando problemas iniciales de bloqueos o configuración.
 
-- **Expansión del Alcance (Scope Creep):**  
-  El alcance (línea roja) aumentó drásticamente de 38 a más de 60 horas cerca del 23 de noviembre, demostrando que la planificación inicial fue irreal y hubo reestimación masiva o adición de trabajo.
+- **Expansión del Alcance (Scope Creep):** El alcance (línea roja) aumentó drásticamente de 38 a más de 60 horas cerca del 23 de noviembre, demostrando que la planificación inicial fue irreal y hubo reestimación masiva o adición de trabajo.
 
-- **Retraso en la Finalización:**  
-  El sprint se extendió considerablemente más allá de su fecha de finalización prevista (5 de noviembre).
+- **Retraso en la Finalización:** El sprint se extendió considerablemente más allá de su fecha de finalización prevista (5 de noviembre).
 
 ---
 
 ## 2. Flujo Acumulado y Estabilidad del Backlog
 El Diagrama de Flujo Acumulado (25 de octubre - 23 de noviembre) muestra una acumulación estable de la carga de trabajo total (capa morada) en aproximadamente 125 actividades.
 
-- **Progreso Constante:**  
-  El trabajo finalizado (capa verde) muestra un incremento constante a partir del 5 de noviembre, lo que indica que, a pesar de los problemas del Sprint 1, el equipo logró estabilizar el flujo de trabajo en los sprints posteriores (Sprint 2 y parte del 3).
+- **Progreso Constante:** El trabajo finalizado (capa verde) muestra un incremento constante a partir del 5 de noviembre, lo que indica que, a pesar de los problemas del Sprint 1, el equipo logró estabilizar el flujo de trabajo en los sprints posteriores (Sprint 2 y parte del 3).
 
 ---
 
 ## 3. Consecuencias en el Backlog (Sprints 1, 2 y 3)
 El tablero de tareas refleja directamente los desafíos iniciales:
 
-- **Sprint 1 y 2 (Cerrados):**  
-  La mayoría de las funcionalidades básicas fueron completadas y marcadas como **FINALIZADA**:  
+- **Sprint 1 y 2 (Cerrados):** La mayoría de las funcionalidades básicas fueron completadas y marcadas como **FINALIZADA**:  
   - Registro/Login RF-1.x  
   - Perfiles RF-2.x  
   - Subida de Contenido RF-3.x  
   - Precios RF-4.x  
   - Compras RF-5.x
 
-- **Sprint 3 (Abierto):**  
-  Las dificultades previas provocaron que muchas funcionalidades de interacción y reproducción avanzada (RF-5.3, RF-6.x, RF-7.x, RF-8.x, RF-9.x, RF-10.x) se movieran al Sprint 3, donde permanecen en estado **EN CURSO**, indicando que el equipo no ha logrado ponerse al día con el plan original del proyecto.
+- **Sprint 3 (Abierto):** Las dificultades previas provocaron que muchas funcionalidades de interacción y reproducción avanzada (RF-5.3, RF-6.x, RF-7.x, RF-8.x, RF-9.x, RF-10.x) se movieran al Sprint 3, donde permanecen en estado **EN CURSO**, indicando que el equipo no ha logrado ponerse al día con el plan original del proyecto.
 
 
 <img src="https://github.com/user-attachments/assets/3d5f53bc-53a8-4606-be97-99a2d8d6092d" alt="Imagen 1" width="1200">
@@ -1283,3 +1187,32 @@ Se elaboró el informe correspondiente a la entrega, detallando el progreso real
 - **Próximos Pasos:** Mantener disciplina en seguimiento diario y aplicar estimaciones más realistas.  
 
 **📅 Próxima Reunión Diaria:** 26/11/2025 – 17:30 PM – 120 minutos
+
+---
+
+# Mejora de Calidad del Código (SonarCloud)
+
+En esta sección se detalla el trabajo individual realizado por cada miembro del equipo para analizar la calidad del código mediante **SonarCloud** y resolver las incidencias detectadas (Code Smells, Bugs, Vulnerabilities).
+
+## Participante: Carlos Crespo Clemente
+**Microservicio:** Usuarios (Backend Python/FastAPI)
+
+Se realizó la conexión del repositorio con SonarCloud mediante GitHub Actions y se resolvieron las siguientes incidencias para mejorar la fiabilidad y mantenibilidad del código:
+
+* **Duplicidad de Código (Code Smell):** Se detectó que el literal `"Artista no encontrado"` estaba duplicado en 3 ocasiones dentro del servicio.
+    * *Solución:* Se definió una constante global `ARTIST_NOT_FOUND_MSG = "Artista no encontrado"` y se refactorizó el código para utilizarla en todas las excepciones.
+* **Fiabilidad/Seguridad (Bug):** Uso de `datetime.utcnow()`, el cual está deprecado y puede causar problemas de zona horaria.
+    * *Solución:* Se sustituyó por el estándar moderno `datetime.now(timezone.utc)`.
+* **Consistencia de Tipos (Bug):** La función de guardado de avatar indicaba que retornaba `str` pero en algunos caminos devolvía `None`, generando una inconsistencia de tipos.
+    * *Solución:* Se actualizó el *type hint* de la función a `Optional[str]` para reflejar correctamente el comportamiento.
+* **Rendimiento (Code Smell):** Uso de la función síncrona `open()` dentro de una función asíncrona (`async def`), lo que bloqueaba el bucle de eventos del servidor.
+    * *Solución:* Se instaló la librería `aiofiles` y se refactorizó la escritura del archivo para usar `async with aiofiles.open(...)`, permitiendo operaciones de entrada/salida no bloqueantes.
+
+## Participante: Fernando Parra Salomón
+*(Pendiente de completar con las incidencias resueltas por Fernando)*
+
+## Participante: Samuel Vivas Jiménez
+*(Pendiente de completar con las incidencias resueltas por Samuel)*
+
+## Participante: Pablo Calderón Gómez
+*(Pendiente de completar con las incidencias resueltas por Pablo)*
