@@ -1212,7 +1212,7 @@ Se realizó la conexión del repositorio con SonarCloud mediante GitHub Actions 
 *(Pendiente de completar con las incidencias resueltas por Fernando)*
 
 ## Participante: Samuel Vivas Jiménez
-### **Microservicio:** Estadísticas (Backend Java/Spring Boot)
+**Microservicio:** Estadísticas (Backend Java/Spring Boot)
 
 Se integró el repositorio con SonarCloud para el análisis estático de código y se resolvieron múltiples incidencias de seguridad, mantenibilidad y arquitectura para asegurar la robustez del servicio. A continuación, se detallan las mejoras principales:
 
