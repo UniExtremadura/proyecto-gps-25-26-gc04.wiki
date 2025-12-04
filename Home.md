@@ -1212,7 +1212,30 @@ Se realizó la conexión del repositorio con SonarCloud mediante GitHub Actions 
 *(Pendiente de completar con las incidencias resueltas por Fernando)*
 
 ## Participante: Samuel Vivas Jiménez
-*(Pendiente de completar con las incidencias resueltas por Samuel)*
+### **Microservicio:** Estadísticas (Backend Java/Spring Boot)
+
+Se integró el repositorio con SonarCloud para el análisis estático de código y se resolvieron múltiples incidencias de seguridad, mantenibilidad y arquitectura para asegurar la robustez del servicio. A continuación, se detallan las mejoras principales:
+
+* **Vulnerabilidad de Asignación Masiva (Security Vulnerability):** Se detectó el uso directo de entidades de persistencia (`ReproduccionDocument`) como argumentos en los controladores, lo que exponía la base de datos a modificaciones no autorizadas de campos sensibles.
+    * *Solución:* Se implementaron DTOs (Data Transfer Objects) como `ReproduccionDTO`, `CompraDTO` y `EstadisticasRequestDTO` para desacoplar la capa de persistencia de la API pública y filtrar los datos de entrada de forma segura.
+
+* **Seguridad y SSRF (Security Vulnerability):** En `ContenidoService`, la construcción de URLs para llamadas externas se hacía concatenando cadenas con datos del usuario (email), lo que generaba riesgo de *Path Traversal*.
+    * *Solución:* Se refactorizó el uso de `RestTemplate` para utilizar *URI Templates* (placeholders), delegando la codificación y saneamiento de parámetros al framework.
+
+* **Arquitectura e Inyección de Dependencias (Code Smell):** Se utilizaba *Field Injection* (`@Autowired` en atributos) en los controladores y servicios, lo cual dificulta el testing y permite estados inconsistentes (variables mutables).
+    * *Solución:* Se migró a **Inyección por Constructor** en `EstadisticasApiController`, `ValoracionesApiController` y `EstadisticasUpdaterService`, declarando las dependencias como `final` para garantizar la inmutabilidad.
+
+* **Gestión de Transacciones (Bug):** Métodos anotados con `@Transactional` dentro de `EstadisticasUpdaterService` eran invocados internamente mediante `this`, lo que provocaba que Spring ignorara la transacción (*bypass* del Proxy).
+    * *Solución:* Se implementó la auto-inyección del servicio (`self`) utilizando `@Lazy` en el constructor para asegurar que las llamadas internas pasen por el proxy transaccional correctamente.
+
+* **Mantenibilidad y Complejidad Cognitiva (Code Smell):** Métodos como `getEstadisticasCanciones` y `getEstadisticasAlbumes` superaban el umbral de complejidad cognitiva permitido (17 y 27 puntos), dificultando su lectura.
+    * *Solución:* Se refactorizó la lógica extrayendo bloques de código a métodos privados auxiliares (`inicializarMapaCanciones`, `calcularReproducciones`, etc.), reduciendo la complejidad y mejorando la legibilidad.
+
+* **Observabilidad y Buenas Prácticas (Code Smell):** Uso generalizado de `System.out.println` y `System.err` para trazas, lo cual no es adecuado para entornos productivos.
+    * *Solución:* Se reemplazaron todas las salidas de consola por un **SLF4J Logger** debidamente configurado.
+
+* **Modernización y Estándares (Code Smell):** Ausencia de comentarios en constructores vacíos requeridos por Jackson y uso de sintaxis antigua.
+    * *Solución:* Se añadieron comentarios explicativos a los constructores vacíos de los DTOs y se modernizó la sintaxis de Java (`instanceof`, `Stream.toList()`).
 
 ## Participante: Pablo Calderón Gómez
 *(Pendiente de completar con las incidencias resueltas por Pablo)*
