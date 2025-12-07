@@ -1217,7 +1217,7 @@ Se realizó la conexión del repositorio con SonarCloud mediante GitHub Actions 
     * *Solución:* Se refactorizaron los parámetros y sus usos dentro de la lógica de negocio, renombrándolos a `nom_cancion` e `id_album` para garantizar la consistencia del lenguaje.
 
 * **Duplicidad de Código (Code Smell):** El literal `"Canción no encontrada"` aparecía duplicado explícitamente en 3 puntos distintos del controlador de canciones.
-    * *Solución:* Se definió una constante global `CANCION_NO_ENCONTRADA` al inicio del módulo y se sustituyeron las cadenas literales por esta referencia única, facilitando futuras modificaciones.
+    * *Solución:* Se definió una constante global `SONG_NOT_FOUND` al inicio del módulo y se sustituyeron las cadenas literales por esta referencia única, facilitando futuras modificaciones.
 
 * **Rendimiento y Redundancia (Code Smell):** Se identificó una llamada redundante a `list()` dentro de una función `sorted()`, lo cual generaba una lista intermedia innecesaria en memoria.
     * *Solución:* Se eliminó el *casting* explícito, pasando el iterable directamente a la función de ordenación, optimizando así la ejecución.
