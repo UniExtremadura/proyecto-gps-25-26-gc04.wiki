@@ -1209,7 +1209,21 @@ Se realizó la conexión del repositorio con SonarCloud mediante GitHub Actions 
     * *Solución:* Se instaló la librería `aiofiles` y se refactorizó la escritura del archivo para usar `async with aiofiles.open(...)`, permitiendo operaciones de entrada/salida no bloqueantes.
 
 ## Participante: Fernando Parra Salomón
-*(Pendiente de completar con las incidencias resueltas por Fernando)*
+**Microservicio:** Contenidos (Backend Python/FastAPI)
+
+Se realizó la conexión del repositorio con SonarCloud mediante GitHub Actions y se resolvieron diversas incidencias de mantenibilidad y estándares de codificación para mejorar la salud general del proyecto. Las correcciones principales fueron:
+
+* **Estándares de Naming (Code Smell):** Se detectó el uso de la convención *camelCase* en parámetros como `nomCancion` e `idAlbum`, lo cual incumple la guía de estilo PEP-8 de Python que requiere *snake_case*.
+    * *Solución:* Se refactorizaron los parámetros y sus usos dentro de la lógica de negocio, renombrándolos a `nom_cancion` e `id_album` para garantizar la consistencia del lenguaje.
+
+* **Duplicidad de Código (Code Smell):** El literal `"Canción no encontrada"` aparecía duplicado explícitamente en 3 puntos distintos del controlador de canciones.
+    * *Solución:* Se definió una constante global `CANCION_NO_ENCONTRADA` al inicio del módulo y se sustituyeron las cadenas literales por esta referencia única, facilitando futuras modificaciones.
+
+* **Rendimiento y Redundancia (Code Smell):** Se identificó una llamada redundante a `list()` dentro de una función `sorted()`, lo cual generaba una lista intermedia innecesaria en memoria.
+    * *Solución:* Se eliminó el *casting* explícito, pasando el iterable directamente a la función de ordenación, optimizando así la ejecución.
+
+* **Código Muerto (Code Smell):** Existencia de bloques de código antiguo comentado en el inicializador de rutas (`__init__.py`), lo que dificultaba la legibilidad y mantenimiento.
+    * *Solución:* Se realizó una limpieza del archivo eliminando definitivamente el código obsoleto comentado ("Clean Code").
 
 ## Participante: Samuel Vivas Jiménez
 **Microservicio:** Estadísticas (Backend Java/Spring Boot)
