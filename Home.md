@@ -1265,6 +1265,3 @@ Microservicio: Frontend
 
 * **Accesibilidad / Contraste de Color (WCAG 2.1 AA):** El gradiente del botón .btn-send no cumplía el contraste mínimo de 4.5:1 (contenía valores 2.8:1 y 3.9:1).
     * *Solución:* Se oscurecieron los colores del gradiente (#667eea → #4c51bf y #764ba2 → #5a3d7a), alcanzando ratios de 5.2:1 y 5.8:1, garantizando accesibilidad para usuarios con discapacidad visual.
-
-* **Mantenibilidad y Complejidad Cognitiva (Code Smell):** Métodos como getEstadisticasCanciones y getEstadisticasAlbumes superaban el umbral de complejidad cognitiva permitido (17 y 27 puntos), dificultando su lectura.
-    * *Solución:* Se refactorizó la lógica extrayendo bloques de código a métodos privados auxiliares (inicializarMapaCanciones, calcularReproducciones, etc.), reduciendo la complejidad y mejorando la legibilidad
