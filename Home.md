@@ -1255,7 +1255,7 @@ Se integró el repositorio con SonarCloud para el análisis estático de código
 Microservicio: Frontend
 
 * **Accesibilidad / Validación HTML (WCAG 2.1):** La etiqueta label no estaba asociada a un control en el formulario de álbumes.
-    * *Solución:* Se reemplazó la estructura div + label por fieldset + <legend> para agrupar semánticamente los controles de "Canciones del álbum".
+    * *Solución:* Se reemplazó la estructura div + label por fieldset + legend para agrupar semánticamente los controles de "Canciones del álbum".
 
 * **Calidad de Código / Complejidad de Funciones:** Existían funciones anidadas con más de 4–5 niveles de profundidad (incumplimiento de la regla javascript:S2004).
     * *Solución:* Se extrajeron funciones internas en funciones independientes y reutilizables (como cargarCanciones, crearElementoCancion), y se reemplazaron los callbacks .then() por async/await. Esto redujo la profundidad de anidamiento de 5–6 a 2–3 niveles, mejorando la legibilidad y testabilidad.
