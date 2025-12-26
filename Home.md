@@ -635,8 +635,7 @@ Para estimar el esfuerzo necesario para desarrollar cada historia de usuario, el
 5. **Revisión de discrepancias** Cuando había diferencias significativas entre las estimaciones, se comentaban las razones. Esto normalmente permitía identificar aspectos que algunos miembros no habían considerado. Tras la discusión, se realizaba una nueva votación hasta llegar a un acuerdo.
 
 # Diagrama de Precedencias
-
-<img src="/mnt/data/b33ab293-0f94-4ee4-8bbd-636877f606ce.png" width="2253" height="1213"/>
+<img src="https://github.com/user-attachments/assets/c1547d39-523d-4949-809d-23d3c355e21c" alt="Diagrama de Precedencias" width="800" />
 
 # Migración y gestión del proyecto en JIRA
 El objetivo de este trabajo es trasladar la planificación del proyecto desarrollado en la práctica 1 a la herramienta JIRA, con el fin de gestionar de forma más profesional el proceso de desarrollo y control del progreso.
